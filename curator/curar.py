@@ -32,7 +32,7 @@ MAX_LLM_CALLS = int(os.environ.get("MAX_LLM_CALLS", "30"))
 PROVEEDORES = ([{"nombre": "gemini", "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
                  "modelo": os.environ.get("GEMINI_MODEL", "gemini-flash-latest"), "clave": GEMINI_KEY, "pausa": 4}]
                if GEMINI_KEY else []) + [
-    {"nombre": "pollinations", "url": "https://text.pollinations.ai/openai", "modelo": "openai", "clave": "", "pausa": 16},
+    {"nombre": "pollinations", "url": "https://text.pollinations.ai/openai", "modelo": "openai", "clave": "", "pausa": 47},
 ]
 UA = {"User-Agent": "Mozilla/5.0 (feed-positivo personal curator)"}
 AHORA = datetime.now(timezone.utc)
@@ -60,13 +60,10 @@ def escribir(path, obj):
 
 def extraer_json(texto):
     texto = re.sub(r"^```(json)?|```$", "", (texto or "").strip()).strip()
-    try:
-        return json.loads(texto)
-    except ValueError:
-        m = re.search(r"\{.*\}", texto, re.S)
-        if m:
-            return json.loads(m.group(0))
-        raise
+    i = texto.find("{")
+    if i < 0:
+        raise ValueError("sin JSON")
+    return json.JSONDecoder().raw_decode(texto[i:])[0]
 
 
 _ultima = {}
@@ -95,10 +92,10 @@ def llm(sistema, usuario, temperatura=0.2):
                 cuerpo.update({"temperature": temperatura, "response_format": {"type": "json_object"}})
             try:
                 r = requests.post(prov["url"], headers=headers, json=cuerpo, timeout=180)
-                if r.status_code == 429:
+                if r.status_code in (402, 429) and "FREE_LIMIT" in r.text or r.status_code == 429:
                     ultimo_error = f"429 {r.text[:200]}"
-                    log(f"  IA {prov['nombre']}: límite de uso, espero 30s")
-                    time.sleep(30)
+                    log(f"  IA {prov['nombre']}: límite de uso, espero")
+                    time.sleep(prov["pausa"])
                     continue
                 if r.status_code >= 400:
                     ultimo_error = f"{r.status_code} {r.text[:300]}"
@@ -225,8 +222,9 @@ CONSULTAS_BASE = {
                 "how the brain works", "filosofía estoica", "kurzgesagt"],
     "entretenimiento": ["ingeniería increíble", "naturaleza documental", "amazing engineering", "wildlife short",
                         "lugares increíbles del mundo"],
-    "meditacion": ["meditación guiada 10 minutos", "meditación guiada para calmar la mente",
-                   "guided meditation 10 minutes", "respiración consciente guiada"],
+    "meditacion": ["meditación guiada 10 minutos", "guided meditation 10 minutes"],
+    "shorts": ["historia curiosa #shorts", "AI tip #shorts", "dato científico #shorts", "history facts #shorts",
+               "marketing tip #shorts", "amazing nature #shorts", "psychology fact #shorts"],
 }
 
 NOTICIAS_BASE = [
@@ -239,12 +237,13 @@ NOTICIAS_BASE = [
 def generar_consultas(perfil, reglas, likes):
     base = []
     for tema, qs in CONSULTAS_BASE.items():
-        base += [(q, tema) for q in random.sample(qs, min(2, len(qs)))]
+        n = 1 if tema == "meditacion" else 3 if tema == "shorts" else 2
+        base += [(q, "" if tema == "shorts" else tema) for q in random.sample(qs, min(n, len(qs)))]
     try:
         r = llm(
             "Generás búsquedas para YouTube y Google News para un feed personal positivo. Respondé solo JSON: "
             "{\"youtube\": [{\"q\": \"...\", \"tema\": \"id_tema\"}], \"noticias\": [{\"q\": \"...\", \"idioma\": \"es|en\"}]}. "
-            "Dá 14 búsquedas de YouTube variadas (mitad español, mitad inglés; incluí 2 de meditación guiada y 3 que "
+            "Dá 14 búsquedas de YouTube variadas (mitad español, mitad inglés; incluí solo 1 de meditación guiada y 5 que "
             "terminen en #shorts) y 5 de noticias, enfocadas en novedades positivas o útiles (IA, ciencia, negocios). "
             "Variá subtemas para que el feed no se repita.",
             json.dumps({"temas": perfil["temas"], "reglas_del_dueño": reglas.get("reglas", []),
@@ -254,7 +253,7 @@ def generar_consultas(perfil, reglas, likes):
         yt = [(c["q"], c.get("tema", "")) for c in r.get("youtube", []) if c.get("q")]
         nt = [(c["q"], c.get("idioma", "es")) for c in r.get("noticias", []) if c.get("q")]
         log(f"Consultas IA: {len(yt)} YouTube, {len(nt)} noticias")
-        return yt + random.sample(base, 4), nt + random.sample(NOTICIAS_BASE, 2)
+        return yt + random.sample(base, 6), nt + random.sample(NOTICIAS_BASE, 2)
     except Exception as e:
         log("Consultas por defecto:", e)
         return base, NOTICIAS_BASE
@@ -390,7 +389,7 @@ def efemerides():
 
 # ---------------------------------------------------------------- filtro
 
-def filtrar(candidatos, perfil, reglas, likes, dislikes, lote=20):
+def filtrar(candidatos, perfil, reglas, likes, dislikes, lote=25):
     sistema = (
         "Sos el curador estricto de un feed personal positivo. Recibís candidatos (título, canal, descripción) y "
         "decidís cuáles entran. Ante la duda, rechazá: es preferible perder algo bueno que dejar pasar basura. "
@@ -403,16 +402,20 @@ def filtrar(candidatos, perfil, reglas, likes, dislikes, lote=20):
     )
     contexto = {"perfil": perfil, "reglas_del_dueño": reglas.get("reglas", []),
                 "ejemplos_que_le_gustaron": likes, "ejemplos_que_NO_le_gustaron": dislikes}
-    aprobados, evaluados = [], set()
+    aprobados, evaluados, fallos = [], set(), 0
     for i in range(0, len(candidatos), lote):
         grupo = candidatos[i:i + lote]
         payload = [{"id": c["id"], "titulo": c["titulo"], "canal": c.get("canal"), "tipo": c["tipo"],
                     "descripcion": c.get("descripcion", "")[:250]} for c in grupo]
         try:
             r = llm(sistema, json.dumps({**contexto, "candidatos": payload}, ensure_ascii=False))
+            fallos = 0
         except Exception as e:
-            log("Filtro detenido:", e)
-            break
+            fallos += 1
+            log("Lote salteado:", e)
+            if fallos >= 2 or "Límite" in str(e):
+                break
+            continue
         por_id = {c["id"]: c for c in grupo}
         for v in r.get("items", []):
             c = por_id.get(v.get("id"))
@@ -431,6 +434,35 @@ def filtrar(candidatos, perfil, reglas, likes, dislikes, lote=20):
         log(f"  Lote {i // lote + 1}: {len([x for x in grupo if x['id'] in evaluados])} evaluados, "
             f"{len(aprobados)} aprobados acumulados")
     return aprobados, evaluados
+
+
+def enriquecer(items):
+    """Para los videos aprobados: nombre del canal (oEmbed) y si es un short vertical."""
+    for it in items:
+        if it.get("fuente") != "youtube":
+            continue
+        if not it.get("canal") or not it.get("canal_id"):
+            try:
+                o = requests.get("https://www.youtube.com/oembed", params={"url": it["url"], "format": "json"},
+                                 timeout=10, headers=UA).json()
+                it["canal"] = it.get("canal") or o.get("author_name", "")
+                it["canal_id"] = it.get("canal_id") or o.get("author_url", "")
+            except Exception:
+                pass
+        d = it.get("duracion")
+        if it["tipo"] != "short" and (d is None or d <= 180) and es_short(it["yt"]):
+            it["tipo"] = "short"
+
+
+def balancear(aprobados, max_meditaciones=3):
+    salida, med = [], 0
+    for a in sorted(aprobados, key=lambda x: -x.get("score", 0)):
+        if a.get("tema") == "meditacion":
+            med += 1
+            if med > max_meditaciones:
+                continue
+        salida.append(a)
+    return salida
 
 
 # ---------------------------------------------------------------- main
@@ -464,6 +496,8 @@ def main():
     log(f"Candidatos nuevos para evaluar: {len(unicos)}")
 
     aprobados, evaluados = filtrar(unicos, perfil, reglas, likes, dislikes)
+    aprobados = balancear(aprobados)
+    enriquecer(aprobados)
     for a in aprobados:
         a["agregado"] = AHORA.isoformat()
         a.pop("tema_sugerido", None)
@@ -471,6 +505,7 @@ def main():
 
     # Mezcla y limpieza del pool
     items = [it for it in feed.get("items", []) if it.get("canal_id") not in bloqueados and it["id"] not in no_quiero]
+    enriquecer([it for it in items if it.get("fuente") == "youtube" and not it.get("canal_id")])
     items = aprobados + items
     limite_nota = (AHORA - timedelta(days=10)).isoformat()
     limite_otro = (AHORA - timedelta(days=150)).isoformat()
