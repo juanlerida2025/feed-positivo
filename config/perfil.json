@@ -1,0 +1,26 @@
+{
+  "descripcion": "Feed personal positivo. Contenido que enseña, entretiene de verdad y deja la cabeza mejor de lo que estaba.",
+  "temas": [
+    {"id": "ia", "nombre": "Inteligencia artificial", "detalle": "novedades, herramientas, tutoriales, agentes, automatización; noticias de IA sin alarmismo", "peso": 1.3},
+    {"id": "historia", "nombre": "Historia y documentales", "detalle": "civilizaciones, imperios, biografías, guerras contadas con rigor, curiosidades históricas", "peso": 1.2},
+    {"id": "negocios", "nombre": "Negocios y marketing", "detalle": "ventas, Instagram, marketing digital, emprendimiento, casos de empresas, estrategia", "peso": 1.1},
+    {"id": "ciencia", "nombre": "Ciencia, psicología y filosofía", "detalle": "cómo funciona la mente, el universo, hábitos, estoicismo, divulgación científica", "peso": 1.0},
+    {"id": "entretenimiento", "nombre": "Entretenimiento sano", "detalle": "humor inteligente, naturaleza, viajes, ingeniería, cosas asombrosas", "peso": 0.9},
+    {"id": "meditacion", "nombre": "Meditación", "detalle": "meditaciones guiadas de 5 a 20 minutos, respiración, calma", "peso": 0.6}
+  ],
+  "bloquear": [
+    "sexualización o contenido que usa el cuerpo para atraer clicks",
+    "peleas o guerra de sexos hombre-mujer, red pill, feminismo militante",
+    "contenido woke o ideología de izquierda, progresismo, socialismo",
+    "noticias alarmistas o diseñadas para asustar o indignar",
+    "chismes, farándula, vidas de influencers o famosos",
+    "crimen, policiales, tragedias, accidentes, true crime",
+    "vendehumo, gurús de hacerse rico rápido, clickbait, títulos exagerados, contenido vacío",
+    "bromas pesadas, retos estúpidos, contenido de bajo valor"
+  ],
+  "permitir_con_criterio": [
+    "política: solo si es de derecha/liberal y con argumentos, nunca peleas ni insultos"
+  ],
+  "idiomas": ["es", "en"],
+  "preferir_espanol": true
+}

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0d10">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Feed+">
+<title>Feed Positivo</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <nav class="tabs">
+    <button data-tab="feed" class="activo">Para vos</button>
+    <button data-tab="guardados">Guardados</button>
+  </nav>
+  <button id="btn-sonido" class="sonido" aria-label="Sonido"></button>
+</header>
+
+<main id="feed" class="feed" aria-live="polite"></main>
+
+<section id="guardados" class="guardados oculto">
+  <h2>Guardados</h2>
+  <p class="sub">Ideas y contenido que marcaste para después.</p>
+  <div id="lista-guardados"></div>
+  <div class="estado" id="estado"></div>
+</section>
+
+<div id="hoja" class="hoja oculto" role="dialog" aria-modal="true">
+  <div class="hoja-caja">
+    <h3 id="hoja-titulo">Decile al curador</h3>
+    <p id="hoja-sub" class="sub"></p>
+    <textarea id="hoja-texto" rows="4" placeholder="Ej: más de Roma antigua, menos noticias de celulares, este canal me encanta..."></textarea>
+    <div class="hoja-botones">
+      <button id="hoja-cancelar" class="sec">Cancelar</button>
+      <button id="hoja-enviar" class="pri">Enviar</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script src="https://www.youtube.com/iframe_api"></script>
+<script src="app.js"></script>
+</body>
+</html>
