@@ -32,10 +32,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          curl -sS -i https://models.github.ai/catalog/models -H "Authorization: Bearer $GITHUB_TOKEN" | head -c 600; echo
-          curl -sS -i -X POST https://models.github.ai/inference/chat/completions -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -d '{"model":"openai/gpt-4o-mini","messages":[{"role":"user","content":"di hola"}]}' | head -c 1500; echo
-          env | grep -i proxy || true
+          B='{"model":"openai","messages":[{"role":"user","content":"Respondé solo JSON {\"saludo\": \"hola\"}"}]}'
+          echo "== azure"; curl -sS -m 40 -i -X POST https://models.inference.ai.azure.com/chat/completions -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -d '{"model":"gpt-4o-mini","messages":[{"role":"user","content":"hola"}]}' | head -c 700; echo
+          echo "== poll1"; curl -sS -m 60 -i -X POST https://text.pollinations.ai/openai -H "Content-Type: application/json" -d "$B" | head -c 900; echo
+          echo "== poll2"; curl -sS -m 60 -i -X POST https://gen.pollinations.ai/v1/chat/completions -H "Content-Type: application/json" -d "$B" | head -c 700; echo
+          echo "== ghm"; curl -sS -m 40 -i -X POST "https://models.github.ai/orgs/juanlerida2025/inference/chat/completions" -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -d '{"model":"openai/gpt-4o-mini","messages":[{"role":"user","content":"hola"}]}' | head -c 500; echo
       - name: Curar
+        if: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           MAX_LLM_CALLS: "18"
