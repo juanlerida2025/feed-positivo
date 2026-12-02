@@ -389,7 +389,7 @@ def efemerides():
 
 # ---------------------------------------------------------------- filtro
 
-def filtrar(candidatos, perfil, reglas, likes, dislikes, lote=25):
+def filtrar(candidatos, perfil, reglas, likes, dislikes, lote=15):
     sistema = (
         "Sos el curador estricto de un feed personal positivo. Recibís candidatos (título, canal, descripción) y "
         "decidís cuáles entran. Ante la duda, rechazá: es preferible perder algo bueno que dejar pasar basura. "
