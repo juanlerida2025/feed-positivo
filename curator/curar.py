@@ -92,8 +92,14 @@ def llm(sistema, usuario, temperatura=0.2):
                     ultimo_error = f"{r.status_code} {r.text[:300]}"
                     log(f"  IA error {modelo}: {ultimo_error}")
                     break
-                texto = r.json()["choices"][0]["message"]["content"]
+                try:
+                    texto = r.json()["choices"][0]["message"]["content"] or ""
+                except ValueError:
+                    log(f"  IA respuesta rara {r.status_code} {r.headers.get('content-type')}: {r.text[:300]!r}")
+                    raise
                 texto = re.sub(r"^```(json)?|```$", "", texto.strip()).strip()
+                if not texto.startswith("{"):
+                    log(f"  IA texto no JSON: {texto[:200]!r}")
                 return json.loads(texto)
             except (requests.RequestException, ValueError, KeyError) as e:
                 ultimo_error = str(e)
