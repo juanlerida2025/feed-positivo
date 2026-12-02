@@ -26,10 +26,14 @@ CONFIG = RAIZ / "config"
 DATA = RAIZ / "data"
 DOCS = RAIZ / "docs"
 
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
-MODELOS = [m for m in os.environ.get("MODELOS", "openai/gpt-4.1-mini,openai/gpt-4o-mini").split(",") if m]
-LLM_URL = "https://models.github.ai/inference/chat/completions"
-MAX_LLM_CALLS = int(os.environ.get("MAX_LLM_CALLS", "20"))
+GEMINI_KEY = os.environ.get("GEMINI_API_KEY", "")
+MAX_LLM_CALLS = int(os.environ.get("MAX_LLM_CALLS", "30"))
+# Proveedores de IA en orden de preferencia: Gemini (si hay clave) y Pollinations (gratis, sin clave)
+PROVEEDORES = ([{"nombre": "gemini", "url": "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+                 "modelo": os.environ.get("GEMINI_MODEL", "gemini-flash-latest"), "clave": GEMINI_KEY, "pausa": 4}]
+               if GEMINI_KEY else []) + [
+    {"nombre": "pollinations", "url": "https://text.pollinations.ai/openai", "modelo": "openai", "clave": "", "pausa": 16},
+]
 UA = {"User-Agent": "Mozilla/5.0 (feed-positivo personal curator)"}
 AHORA = datetime.now(timezone.utc)
 
@@ -54,61 +58,60 @@ def escribir(path, obj):
 
 # ---------------------------------------------------------------- IA
 
+def extraer_json(texto):
+    texto = re.sub(r"^```(json)?|```$", "", (texto or "").strip()).strip()
+    try:
+        return json.loads(texto)
+    except ValueError:
+        m = re.search(r"\{.*\}", texto, re.S)
+        if m:
+            return json.loads(m.group(0))
+        raise
+
+
+_ultima = {}
+
+
 def llm(sistema, usuario, temperatura=0.2):
-    """Llama a GitHub Models y devuelve un dict (respuesta JSON)."""
+    """Llama a la IA y devuelve un dict (respuesta JSON). Prueba cada proveedor en orden."""
     global llm_calls
-    if not TOKEN:
-        raise RuntimeError("Falta GITHUB_TOKEN")
-    if llm_calls >= MAX_LLM_CALLS:
-        raise RuntimeError("Límite de llamadas a la IA en esta corrida")
     ultimo_error = None
-    for modelo in MODELOS:
+    for prov in PROVEEDORES:
         for intento in range(3):
+            if llm_calls >= MAX_LLM_CALLS:
+                raise RuntimeError("Límite de llamadas a la IA en esta corrida")
+            espera = prov["pausa"] - (time.time() - _ultima.get(prov["nombre"], 0))
+            if espera > 0:
+                time.sleep(espera)
             llm_calls += 1
+            _ultima[prov["nombre"]] = time.time()
+            headers = {"Content-Type": "application/json"}
+            if prov["clave"]:
+                headers["Authorization"] = f"Bearer {prov['clave']}"
+            cuerpo = {"model": prov["modelo"], "messages": [
+                {"role": "system", "content": sistema + " Respondé únicamente con un objeto JSON válido, sin texto extra."},
+                {"role": "user", "content": usuario}]}
+            if prov["nombre"] == "gemini":
+                cuerpo.update({"temperature": temperatura, "response_format": {"type": "json_object"}})
             try:
-                r = requests.post(
-                    LLM_URL,
-                    headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json",
-                             "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"},
-                    json={
-                        "model": modelo,
-                        "temperature": temperatura,
-                        "response_format": {"type": "json_object"},
-                        "messages": [
-                            {"role": "system", "content": sistema},
-                            {"role": "user", "content": usuario},
-                        ],
-                    },
-                    timeout=120,
-                )
+                r = requests.post(prov["url"], headers=headers, json=cuerpo, timeout=180)
                 if r.status_code == 429:
-                    espera = int(r.headers.get("retry-after", "20") or 20)
-                    log(f"  IA: límite de uso ({modelo}), espero {min(espera, 65)}s")
                     ultimo_error = f"429 {r.text[:200]}"
-                    if espera > 120:
-                        break  # cuota diaria agotada para este modelo: probar otro
-                    time.sleep(min(espera, 65))
+                    log(f"  IA {prov['nombre']}: límite de uso, espero 30s")
+                    time.sleep(30)
                     continue
                 if r.status_code >= 400:
                     ultimo_error = f"{r.status_code} {r.text[:300]}"
-                    log(f"  IA error {modelo}: {ultimo_error}")
-                    break
-                try:
-                    texto = r.json()["choices"][0]["message"]["content"] or ""
-                except ValueError:
-                    log(f"  IA respuesta rara {r.status_code} {r.headers.get('content-type')} url={r.url} "
-                        f"hist={[h.status_code for h in r.history]}: {r.text[:300]!r}")
-                    raise
-                texto = re.sub(r"^```(json)?|```$", "", texto.strip()).strip()
-                if not texto.startswith("{"):
-                    log(f"  IA texto no JSON: {texto[:200]!r}")
-                return json.loads(texto)
-            except (requests.RequestException, ValueError, KeyError) as e:
-                ultimo_error = str(e)
-                log(f"  IA fallo ({modelo}): {e}")
-                time.sleep(5)
-            if llm_calls >= MAX_LLM_CALLS:
-                raise RuntimeError("Límite de llamadas a la IA en esta corrida")
+                    log(f"  IA {prov['nombre']} error: {ultimo_error}")
+                    if r.status_code in (401, 403):
+                        break
+                    time.sleep(10)
+                    continue
+                return extraer_json(r.json()["choices"][0]["message"]["content"])
+            except (requests.RequestException, ValueError, KeyError, TypeError) as e:
+                ultimo_error = str(e)[:300]
+                log(f"  IA {prov['nombre']} fallo: {ultimo_error}")
+                time.sleep(8)
     raise RuntimeError(f"IA no disponible: {ultimo_error}")
 
 
