@@ -28,6 +28,13 @@ jobs:
           cache: pip
           cache-dependency-path: curator/requirements.txt
       - run: pip install -r curator/requirements.txt
+      - name: Diagnostico IA
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          curl -sS -i https://models.github.ai/catalog/models -H "Authorization: Bearer $GITHUB_TOKEN" | head -c 600; echo
+          curl -sS -i -X POST https://models.github.ai/inference/chat/completions -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -d '{"model":"openai/gpt-4o-mini","messages":[{"role":"user","content":"di hola"}]}' | head -c 1500; echo
+          env | grep -i proxy || true
       - name: Curar
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
