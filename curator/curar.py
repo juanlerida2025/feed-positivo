@@ -137,6 +137,8 @@ def leer_feedback(topic):
                     msg = json.loads(ev.get("message", "{}"))
                 except ValueError:
                     continue
+                if msg.get("tipo") == "cambio":
+                    continue  # los pedidos de cambio los procesa el agente (pedidos.py)
                 fid = msg.get("fid") or ev.get("id")
                 if fid in vistos:
                     continue

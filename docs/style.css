@@ -101,3 +101,12 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 @media (min-width: 700px) {
   .feed .card { max-width: 480px; margin: 0 auto; }
 }
+
+#cambios textarea, #cambios input { width: 100%; border-radius: 12px; border: 1px solid #333; background: var(--panel);
+  color: var(--texto); padding: 12px; font: inherit; resize: none; margin-bottom: 4px; }
+#btn-dictar.grabando { background: var(--malo); color: #000; }
+.tit-hist { margin: 28px 0 10px; font-size: 16px; }
+.pedido { background: var(--panel); border-radius: 14px; padding: 12px; margin-bottom: 10px; font-size: 14px; }
+.pedido .est { font-size: 12px; font-weight: 700; color: var(--suave); text-transform: uppercase; letter-spacing: .04em; }
+.pedido .est.hecho { color: var(--acento); } .pedido .est.error { color: var(--malo); }
+.pedido .resp { color: var(--suave); margin-top: 6px; }

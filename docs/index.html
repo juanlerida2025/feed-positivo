@@ -19,6 +19,7 @@
   <nav class="tabs">
     <button data-tab="feed" class="activo">Para vos</button>
     <button data-tab="guardados">Guardados</button>
+    <button data-tab="cambios">Cambios</button>
   </nav>
   <button id="btn-sonido" class="sonido" aria-label="Sonido"></button>
 </header>
@@ -30,6 +31,22 @@
   <p class="sub">Ideas y contenido que marcaste para después.</p>
   <div id="lista-guardados"></div>
   <div class="estado" id="estado"></div>
+</section>
+
+<section id="cambios" class="guardados oculto">
+  <h2>Pedir cambios</h2>
+  <p class="sub">Pedí lo que quieras: qué contenido ver, qué sacar, o cambios en la app misma. Un agente lo hace en unos minutos.</p>
+  <div id="clave-caja" class="oculto">
+    <p class="sub">La primera vez, escribí tu clave de cambios:</p>
+    <input id="clave" type="text" autocomplete="off" autocapitalize="off" placeholder="clave">
+  </div>
+  <textarea id="cambio-texto" rows="5" placeholder="Ej: quiero más videos cortos de historia, sacá las noticias de celulares, poné un botón para ver solo meditaciones..."></textarea>
+  <div class="hoja-botones">
+    <button id="btn-dictar" class="sec">Dictar</button>
+    <button id="btn-cambio" class="pri">Enviar pedido</button>
+  </div>
+  <h3 class="tit-hist">Tus pedidos</h3>
+  <div id="lista-pedidos"></div>
 </section>
 
 <div id="hoja" class="hoja oculto" role="dialog" aria-modal="true">

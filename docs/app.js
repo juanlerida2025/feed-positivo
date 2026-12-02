@@ -19,6 +19,7 @@
     LS.set("salida", estado.salida); LS.set("sonido", estado.sonido);
   };
 
+  let pedidos = [];
   let config = {}, feed = { items: [] }, cola = [], repaso = false, finMostrado = false;
   const $feed = document.getElementById("feed");
 
@@ -64,7 +65,7 @@
   async function vaciarSalida() {
     if (enviando || !config.ntfy_topic) return;
     enviando = true;
-    const recibidos = new Set(feed.feedback_recibido || []);
+    const recibidos = new Set([...(feed.feedback_recibido || []), ...pedidos.map((p) => p.fid)]);
     const ahora = Date.now();
     for (const s of estado.salida) {
       if (recibidos.has(s.msg.fid)) { s.ok = true; continue; }
@@ -333,11 +334,12 @@
   // pestañas
   document.querySelectorAll(".tabs button").forEach((b) => b.onclick = () => {
     document.querySelectorAll(".tabs button").forEach((x) => x.classList.toggle("activo", x === b));
-    const g = b.dataset.tab === "guardados";
-    document.getElementById("guardados").classList.toggle("oculto", !g);
+    const tab = b.dataset.tab, g = tab !== "feed";
+    document.getElementById("guardados").classList.toggle("oculto", tab !== "guardados");
+    document.getElementById("cambios").classList.toggle("oculto", tab !== "cambios");
     $feed.classList.toggle("oculto", g);
     $son.classList.toggle("oculto", g);
-    if (g) { detenerPlayer(document.querySelector(".card.activa")); pintarGuardados(); }
+    if (g) { detenerPlayer(document.querySelector(".card.activa")); tab === "guardados" ? pintarGuardados() : pintarCambios(); }
     else { const a = document.querySelector(".card.activa"); if (a) activar(a); }
   });
 
@@ -356,12 +358,67 @@
       ((feed.reglas || []).length ? ` · Reglas del curador: ${feed.reglas.join(" | ")}` : "");
   }
 
+  // ------------------------------------------------------------ pedidos de cambio
+  const $clave = document.getElementById("clave");
+  async function cargarPedidos() {
+    try { pedidos = (await (await fetch("pedidos.json", { cache: "no-store" })).json()).pedidos || []; } catch { pedidos = []; }
+  }
+  function pintarCambios() {
+    document.getElementById("clave-caja").classList.toggle("oculto", !!LS.get("clave", ""));
+    const mios = LS.get("mis_pedidos", []);
+    const lista = mios.map((m) => ({ ...m, ...(pedidos.find((p) => p.fid === m.fid) || { estado: "enviado" }) }));
+    for (const p of pedidos) if (!lista.some((x) => x.fid === p.fid)) lista.push(p);
+    lista.sort((a, z) => (z.ts || "").localeCompare(a.ts || ""));
+    const nombre = { enviado: "Enviado", pendiente: "En cola", procesando: "Trabajando", hecho: "Hecho", error: "No se pudo" };
+    document.getElementById("lista-pedidos").innerHTML = lista.length ? lista.map((p) => `
+      <div class="pedido"><div class="est ${esc(p.estado)}">${esc(nombre[p.estado] || p.estado)}</div>
+      <div>${esc(p.texto)}</div>${p.respuesta ? `<div class="resp">${esc(p.respuesta)}</div>` : ""}</div>`).join("")
+      : `<p class="sub">Todavía no pediste cambios.</p>`;
+  }
+  document.getElementById("btn-cambio").onclick = async () => {
+    const ta = document.getElementById("cambio-texto"), texto = ta.value.trim();
+    if (!texto) return;
+    let clave = LS.get("clave", "");
+    if (!clave) {
+      clave = $clave.value.trim().toLowerCase();
+      if (!clave) { toast("Falta la clave de cambios"); $clave.focus(); return; }
+      const h = [...new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(clave)))]
+        .map((b) => b.toString(16).padStart(2, "0")).join("");
+      if (h !== config.clave_cambios_sha256) { toast("Esa clave no es correcta"); return; }
+      LS.set("clave", clave);
+    }
+    const msg = { fid: "c" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), tipo: "cambio", texto, clave, ts: new Date().toISOString() };
+    estado.salida.push({ msg, enviado: 0 }); guardar(); vaciarSalida();
+    const mios = LS.get("mis_pedidos", []); mios.push({ fid: msg.fid, texto, ts: msg.ts }); LS.set("mis_pedidos", mios.slice(-100));
+    ta.value = ""; toast("Pedido enviado. Mirá acá cómo avanza."); pintarCambios();
+  };
+  // dictado por voz (si el navegador lo permite; si no, usá el micrófono del teclado)
+  const Reco = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const $dictar = document.getElementById("btn-dictar");
+  if (!Reco) $dictar.onclick = () => { document.getElementById("cambio-texto").focus(); toast("Tocá el micrófono del teclado para dictar"); };
+  else {
+    let reco = null;
+    $dictar.onclick = () => {
+      if (reco) { reco.stop(); return; }
+      reco = new Reco(); reco.lang = "es-AR"; reco.continuous = true; reco.interimResults = true;
+      const ta = document.getElementById("cambio-texto"), base = ta.value ? ta.value + " " : "";
+      reco.onresult = (e) => { ta.value = base + [...e.results].map((r) => r[0].transcript).join(" "); };
+      reco.onend = () => { reco = null; $dictar.classList.remove("grabando"); $dictar.textContent = "Dictar"; };
+      reco.onerror = () => { toast("No pude usar el micrófono. Probá con el del teclado."); };
+      reco.start(); $dictar.classList.add("grabando"); $dictar.textContent = "Listo";
+    };
+  }
+  setInterval(async () => {
+    if (!document.getElementById("cambios").classList.contains("oculto")) { await cargarPedidos(); pintarCambios(); }
+  }, 30000);
+
   // ------------------------------------------------------------ arranque
   async function cargar() {
     pintarSonido();
     try { config = await (await fetch("config.json", { cache: "no-store" })).json(); } catch {}
     try { feed = await (await fetch("feed.json", { cache: "no-store" })).json(); } catch { feed = { items: [] }; }
     feed.items ||= [];
+    await cargarPedidos();
     // limpiar vistos viejos (más de 120 días)
     const lim = Date.now() - 120 * 864e5;
     for (const k in estado.vistos) if (estado.vistos[k] < lim) delete estado.vistos[k];

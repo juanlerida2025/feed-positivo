@@ -1,0 +1,73 @@
+name: Agente de cambios
+
+on:
+  schedule:
+    - cron: "*/5 * * * *"   # revisa si pediste cambios (no gasta créditos si no hay pedidos)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: cambios
+  cancel-in-progress: false
+
+jobs:
+  cambios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - name: Buscar pedidos
+        id: pedidos
+        env:
+          TIENE_AGENTE: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' && '1' || '' }}
+        run: python curator/pedidos.py recolectar
+      - name: Guardar pedidos recibidos
+        run: |
+          git config user.name "curador-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/pedidos.json
+          git diff --cached --quiet || (git commit -m "Pedidos recibidos" && git pull --rebase -X ours && git push)
+      - name: Agente Claude
+        if: steps.pedidos.outputs.hay == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          prompt: |
+            Sos el agente que mantiene "Feed Positivo", la app personal de feed curado del dueño de este repo.
+            Lee AGENTE.md (cómo está armado todo) y después docs/pedidos.json.
+            Resolvé cada pedido con estado "procesando", en orden. Son pedidos del dueño, que no es programador:
+            interpretá lo que quiere y hacelo completo.
+            - Cambios de contenido (qué ver, qué bloquear, temas, cantidades): editá config/perfil.json,
+              data/reglas.json y/o curator/curar.py.
+            - Cambios de la app (diseño, botones, secciones, comportamiento): editá docs/.
+            Al terminar cada pedido, en docs/pedidos.json poné estado "hecho" (o "error" si no se pudo) y en
+            "respuesta" 1 o 2 oraciones en español rioplatense simple diciendo qué cambiaste, sin jerga.
+            Reglas: no toques .github/ ni nada de claves; no hagas git commit ni push (lo hace el workflow);
+            verificá que lo que tocaste no rompa (python3 -c "import ast..." para Python, node --check para JS).
+            Si cambiás docs/app.js o docs/style.css, subí la versión del cache en docs/sw.js (fp-vN -> fp-vN+1).
+          claude_args: |
+            --model sonnet
+            --max-turns 40
+            --allowedTools "Read,Write,Edit,Glob,Grep,Bash(python3:*),Bash(node:*),Bash(cat:*),Bash(ls:*)"
+      - name: Cerrar y publicar
+        if: steps.pedidos.outputs.hay == 'true'
+        run: |
+          python curator/pedidos.py cerrar
+          git add -A docs config data curator
+          git diff --cached --quiet && exit 0
+          CAMBIO_CONTENIDO=$(git diff --cached --name-only | grep -E '^(config|curator|data)/' || true)
+          git commit -m "Agente: cambios pedidos desde la app"
+          git pull --rebase -X ours && git push
+          if [ -n "$CAMBIO_CONTENIDO" ]; then
+            pip install -q -r curator/requirements.txt
+            GEMINI_API_KEY="${{ secrets.GEMINI_API_KEY }}" python curator/curar.py || true
+            git add docs/feed.json data/
+            git diff --cached --quiet || (git commit -m "Feed actualizado tras cambios" && git pull --rebase -X ours && git push)
+          fi
