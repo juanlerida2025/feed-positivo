@@ -62,7 +62,7 @@ def recolectar():
     hay = bool(pendientes) and bool(os.environ.get("TIENE_AGENTE"))
     if pendientes and not hay:
         for p in pendientes:
-            p["respuesta"] = "Esperando: falta configurar la clave del agente (CLAUDE_CODE_OAUTH_TOKEN)."
+            p["respuesta"] = "En cola: el agente lo toma en su próxima pasada (cada 2 horas, de 9 a 23)."
         escribir(d)
     for p in pendientes:
         if hay:
