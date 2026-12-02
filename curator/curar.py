@@ -68,7 +68,8 @@ def llm(sistema, usuario, temperatura=0.2):
             try:
                 r = requests.post(
                     LLM_URL,
-                    headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"},
+                    headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json",
+                             "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"},
                     json={
                         "model": modelo,
                         "temperature": temperatura,
@@ -95,7 +96,8 @@ def llm(sistema, usuario, temperatura=0.2):
                 try:
                     texto = r.json()["choices"][0]["message"]["content"] or ""
                 except ValueError:
-                    log(f"  IA respuesta rara {r.status_code} {r.headers.get('content-type')}: {r.text[:300]!r}")
+                    log(f"  IA respuesta rara {r.status_code} {r.headers.get('content-type')} url={r.url} "
+                        f"hist={[h.status_code for h in r.history]}: {r.text[:300]!r}")
                     raise
                 texto = re.sub(r"^```(json)?|```$", "", texto.strip()).strip()
                 if not texto.startswith("{"):
