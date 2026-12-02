@@ -62,7 +62,7 @@ def recolectar():
     hay = bool(pendientes) and bool(os.environ.get("TIENE_AGENTE"))
     if pendientes and not hay:
         for p in pendientes:
-            p["respuesta"] = "En cola: el agente lo toma en su próxima pasada (cada 2 horas, de 9 a 23)."
+            p["respuesta"] = "En cola: el agente lo toma en su próxima pasada (una vez por día, a las 19:47)."
         escribir(d)
     for p in pendientes:
         if hay:
