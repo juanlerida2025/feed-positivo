@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T20:59:39.166269+00:00",
+ "generado": "2026-12-15T19:36:48.701614+00:00",
  "feedback_recibido": [],
  "guardados": [],
  "reglas": [],
@@ -12580,22 +12580,6 @@
    "agregado": "2026-12-05T17:16:07.762177+00:00"
   },
   {
-   "id": "nt:e35f14c03a34e4d5",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Favaloro se convirtió en el sexto sabio de La Plata: descubrieron su busto en el Bosque",
-   "canal": "ANDigital",
-   "canal_id": "medio:ANDigital",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSnFfTjlVdzdhZnFpbFdJMkdfbWhKTWZGS05ZdEdQemhiaHdnTThGZnptTkNYWEpyeGFTOURPcjZjVnlqVnBmS2t3Z0pINVBIbWdUZVBwbW1EbWpDZlBDUzFyZmRNZlNjbUxFdFd0OVJtODJ0TkU4WGQ2UEFPaFFWbmRPRHk1Y3FLejNXV1ZkblFNQVljVFFYR1NUMGZJYUpiUk10ZFVvdUZvS05ETFVranN3aGV6aDJ4eDRIbWsxcERrdw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 20:44:01 GMT",
-   "titulo_es": "Favaloro, sexto sabio de La Plata",
-   "resumen_es": "La nota cuenta el homenaje a René Favaloro con el descubrimiento de un busto en el Bosque de La Plata.",
-   "tema": "historia",
-   "score": 7.0,
-   "idioma": "es",
-   "agregado": "2026-12-05T17:16:07.762177+00:00"
-  },
-  {
    "id": "yt:4uvX6dxD6QA",
    "fuente": "youtube",
    "yt": "4uvX6dxD6QA",
@@ -12610,22 +12594,6 @@
    "titulo_es": "Cinco consejos prácticos para usar IA en el trabajo",
    "resumen_es": "Recorre cinco formas de aplicar herramientas de inteligencia artificial en tareas laborales y de estudio.",
    "tema": "ia",
-   "score": 7.0,
-   "idioma": "en",
-   "agregado": "2026-12-05T17:16:07.762177+00:00"
-  },
-  {
-   "id": "nt:3a62ac74992db922",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "75 Breakthroughs by America's National Laboratories",
-   "canal": "Department of Energy (.gov)",
-   "canal_id": "medio:Department of Energy (.gov)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMl93d2JwbHZOdEpwWjdFRGs1aWdjalVzWUV2dEUyNEhteWxrT2dHTVhOMDdpandVR3ZqV2VaUHhWOXBuaURpUDlBMHpHRmVpUV9ac3VGU0N0SnpVRlliYVZVY0l6aUMxcm9manl0SFFDUHlWLVdtLWV0cTRlMF9tbHhqYU5KcTFa?oc=5",
-   "fecha": "Mon, 30 Nov 2026 08:00:00 GMT",
-   "titulo_es": "75 avances de los laboratorios nacionales de Estados Unidos",
-   "resumen_es": "Un repaso de 75 desarrollos científicos y tecnológicos surgidos de los laboratorios nacionales estadounidenses.",
-   "tema": "ciencia",
    "score": 7.0,
    "idioma": "en",
    "agregado": "2026-12-05T17:16:07.762177+00:00"
@@ -12707,22 +12675,6 @@
    "agregado": "2026-12-05T17:16:07.762177+00:00"
   },
   {
-   "id": "nt:ff0d872c1d4eb7d8",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Un fragmento de 70 millones de años podría ser el primer registro de huevos de terópodos en La Pampa",
-   "canal": "Bariloche2000",
-   "canal_id": "medio:Bariloche2000",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcUJabXN6bTMyUGVLYWFBWG03MHVaS3dnTFU2MXhCTVRtS0poM2VJVGFGNnBZY2FfYlVkYkpheXBPMGNzSF9SUTJDVUxIbnR1SjA0eFl4aEEzaFliMDhpTXZGOEpPRXNJQ1p0TXZxSmMxZk9aSzVSNm55UExxcmlkTjhIV3l4OElMcVB6N29HV1hRZzNLcGljYXJjalBZLURIVTdCWWNscW5PZm1ZZDctNDdJVTc0VjBVcVhSQ3A2U3QxQUpnY1VTNVFod24tRDdMN2k3SmRJUkF5bmtxUF9TZHJXRG1kRWxBcDdoVTRHUHNjZm84YXBPQ05kSmnSAYICQVVfeXFMTVZMdTN2TGFBcTlpOEFLcWR2Mnhtdi1uVmVqcmVOZkxfc2lWRkJ0X3R3TnY3SXNfakpTeWhvT1hTaXVJN095NHVuNnVoMWJEVFFhUnFVZUhBa3M5OXhyQ2Vub0ZRT0F3SEszMFIzRzJRb0s5c2VjRGdjemhsRVB4Qm9HWkh4TVFkNUdYNVZMNlhHNHhfbm1WUnIyclRfRjlvV3RWdGd1b2t6eXBFa2xnXzZLcmRuRHhmdUZFYzJQOVl4djdwZnNHSzJ4WmItS29fS0lrdXVJajlKZnI2Y0NXV2loTTZWdDg5QWFzRk15OEstRExQQjh3b0xwbXZFR3JYYnln?oc=5",
-   "fecha": "Fri, 04 Dec 2026 18:59:45 GMT",
-   "titulo_es": "Un posible registro de huevos de terópodos en La Pampa",
-   "resumen_es": "Un fragmento fósil de 70 millones de años podría ser la primera evidencia de huevos de dinosaurios terópodos hallada en La Pampa.",
-   "tema": "ciencia",
-   "score": 7.0,
-   "idioma": "es",
-   "agregado": "2026-12-05T17:16:07.762177+00:00"
-  },
-  {
    "id": "yt:zxKPjD8urG4",
    "fuente": "youtube",
    "yt": "zxKPjD8urG4",
@@ -12742,54 +12694,6 @@
    "agregado": "2026-12-05T17:16:07.762177+00:00"
   },
   {
-   "id": "nt:6e7cefa29a70fd48",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "NVIDIA RTX 3050 sube un 18% su rendimiento al desbloquear un límite oculto descubierto con inteligencia artificial",
-   "canal": "Yahoo",
-   "canal_id": "medio:Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95YldKTHpqNEhVNjdZZlo5Wl9xNkt2OGVIOHhadlExTlRYZ2V4Vks4aXZQbVRBUzVNNTdyN1pBaG5aYm0tdHdYT0M5QUpENEsxN3A2SXk5OS1IblJOa2NfR3lZU1ZFcFlIdzROZ3dqTjNUVEpmWDd5YUxuWQ?oc=5",
-   "fecha": "Fri, 04 Dec 2026 14:41:51 GMT",
-   "titulo_es": "Una IA ayudó a descubrir cómo aumentar el rendimiento de la RTX 3050",
-   "resumen_es": "La nota cuenta cómo se detectó un límite oculto que, al desbloquearse, permitiría mejorar el rendimiento de esta tarjeta gráfica.",
-   "tema": "ia",
-   "score": 6.0,
-   "idioma": "es",
-   "agregado": "2026-12-05T17:16:07.762177+00:00"
-  },
-  {
-   "id": "nt:53869711b9b6bbe8",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Amazon destina hasta 100 millones de dólares a Discovery Labs para acelerar la investigación mediante inteligencia artificial",
-   "canal": "Yahoo Finanzas",
-   "canal_id": "medio:Yahoo Finanzas",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdzJtLUhRYlJZR3ZHa083UlFoMjZ3azNnZEg0X0xRUUhpUDB0S0Z5Q05oWXBXZmRmak1oZzlrdjJHS1piUUM2YnY1NHN2SVBBQ3FCZGFQQzBYaGVMNzg4SjhSWXAxNmVCWWtOYlZZaE1HWm1EdWtUM0E4b3Q4RHFac25Lc1ZtanpSNDY4UmdpYVFaU0RmeG9QMFUweC1TZw?oc=5",
-   "fecha": "Wed, 02 Dec 2026 11:18:19 GMT",
-   "titulo_es": "Amazon invierte hasta 100 millones de dólares en investigación con IA",
-   "resumen_es": "La nota informa sobre la inversión de Amazon en Discovery Labs para acelerar investigaciones mediante inteligencia artificial.",
-   "tema": "ia",
-   "score": 6.0,
-   "idioma": "es",
-   "agregado": "2026-12-05T17:16:07.762177+00:00"
-  },
-  {
-   "id": "nt:6cb44e89f8703df1",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Descubren restos de gigantes extintos de la Edad de Hielo en Chile",
-   "canal": "laGacetaOnline",
-   "canal_id": "medio:laGacetaOnline",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTlyS2R1RnFuRVF6SEg0TlR1M3lZN3llVlV0R0hBcFFYLTgzMmxCS3VaWm1RdzdkRlFUTm83T2lRMF84TFZYTVk5Qi13cmw3WnRCcE9uRU9MN3FJeDR3TTFWeTAxX2J6UUVqb0JXMzJuREhtUEw2SzhkdWxEeDVHaW9HQ1F2UHF5VVVWU3Q4LW1kTjVNZjRRYXV2WkUxNlVCZU9YSTg3TlFNdw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 12:03:49 GMT",
-   "titulo_es": "Encuentran restos de gigantes extintos de la Edad de Hielo en Chile",
-   "resumen_es": "La nota presenta el hallazgo de restos de grandes animales extintos que habitaron Chile durante la Edad de Hielo.",
-   "tema": "historia",
-   "score": 6.0,
-   "idioma": "es",
-   "agregado": "2026-12-05T17:16:07.762177+00:00"
-  },
-  {
    "id": "yt:5DbF6SGsVjI",
    "fuente": "youtube",
    "yt": "5DbF6SGsVjI",
@@ -12806,22 +12710,6 @@
    "tema": "ciencia",
    "score": 6.0,
    "idioma": "en",
-   "agregado": "2026-12-05T17:16:07.762177+00:00"
-  },
-  {
-   "id": "nt:01ff3b0fa3e77fa1",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Día del Médico: cinco profesionales que cambiaron la historia de la medicina",
-   "canal": "Aire de Santa Fe",
-   "canal_id": "medio:Aire de Santa Fe",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONWJ4LU1pTUpOSjExZ1lhaUhoTWhySTFsLVVrX0Q2ckV3NlJ6UHoyelpXTjFIdmU5cHlfcFdyR1hRNk54VklMd2stdi03UUZQemtybjJGb0ZSU0ROZU50U01XYU5iQktWS05wVkJ0OVd3ZlJFamxMeFRQaDZtSHhGTElrMTI1c0RTV0FzVTBFVjVxcmRqS1B0dE1uUlAzcXJuVkxlUG0wQm1nTHlOUlhVbDhvbnRGMklZRFFaWHhCbUdFa3FyTUVJbkliRmJRZw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 18:23:00 GMT",
-   "titulo_es": "Cinco profesionales que cambiaron la historia de la medicina",
-   "resumen_es": "Una nota sobre cinco figuras cuya labor dejó una marca en la historia de la medicina. Puede servir como introducción a sus aportes y al desarrollo de esta disciplina.",
-   "tema": "historia",
-   "score": 6.0,
-   "idioma": "es",
    "agregado": "2026-12-05T17:16:07.762177+00:00"
   },
   {
@@ -13490,38 +13378,6 @@
    "agregado": "2026-12-05T07:56:22.648935+00:00"
   },
   {
-   "id": "nt:09741927895c1506",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "El AI Content Fest 2026 ofrecerá talleres gratuitos de inteligencia artificial para emprendedores en Lima",
-   "canal": "Infobae",
-   "canal_id": "medio:Infobae",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTFQ0YmxZOUJta2RNY3NPQW1tY3NzaERmTTF0ZTE3Qm81SFBLaF9kWVBoYi1yNVNLem1JRmVHampicDNSZ2g1MFJ5LV9ZcEIySWtHOURpQ0w0YnpNeS1feGFrMFhQeWZTNHJTTlFWcUxwMGxXTXQzYUJjNXNUTFZTdzh0MF9VcnczRWNfUVVmRDdHa2hqT0VCNU9MZ29TanpMY2ctRWpQRkJqN1o4dzBFSDRyUTV1SnludFJYcFUxS0lUTFZDWGJkSVBPX21YZGtLeS1GSlVpOVpXUC1yQ29z0gH6AUFVX3lxTE84ZXN6c1RxNkhKV2xfYjExVWxIbldTalRxOGRsQjJIaEhGRkdKYnBEeVA2UkZxWllNckhISHNYQUZxMWVlWmxCRm5ZeDU2bGR5SXlEeWpnb0hNWUQxdlJSWlE2UzNqVlRxZlo1ZWg5QnUyVkhEWHBRTl9OcmNORHNHWTVWcFl4VEFwX25IdnlFd2dGLVJXNldsZ2dWckxHeUw2WmtkMG5WVjRNbURWSnlmZHFLOVNpZHYwS0RXZmdsdDZKYllUT2QzaVJWdEhCWDlqNS1CX1RVZ2I5OTlJekNYWklFdWZQQlhJYkRhdWduYUwybi1kQzh6T0E?oc=5",
-   "fecha": "Wed, 02 Dec 2026 18:16:00 GMT",
-   "titulo_es": "Talleres gratuitos de inteligencia artificial para emprendedores en Lima",
-   "resumen_es": "El AI Content Fest 2026 ofrecerá talleres gratuitos de IA dirigidos a emprendedores. La nota informa sobre esta propuesta de formación en Lima.",
-   "tema": "ia",
-   "score": 6.0,
-   "idioma": "es",
-   "agregado": "2026-12-05T07:56:22.648935+00:00"
-  },
-  {
-   "id": "nt:91e26f644706c29a",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "» Conferencias Internacionales EEyN: Aldo Geuna analizó cómo la inteligencia artificial puede abrir una nueva etapa de descubrimientos científicos",
-   "canal": "unsam",
-   "canal_id": "medio:unsam",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVVlyOWxPQWtqcjBCOUJxWXFzMmtUWFcycWpfdDMzOUtuQzZaTFZuM3ZoY2pmM2ItRVZta01pVHZIM3FPdUJCdlpyT0VWUEF5eDEtdTR2ZG5RSHQteUdNRWdUQmx2QVMtdzZjNUZDVUxhbTJSUklmbWlPSXM3VU9Mc2JHaGw3Nm80enFsNFJtMkxzSWl1TFEzOWsyMzJfM2NaNTZVOVprTjBSQ1M4Sy1KMVJpeUlLdGZSVnE5YTN6V2o0VUZKOU9YclU3eWNJc01QMmNTOTU4LWxidzZSeDQ5YmE2YkFKQWpKYWlmY0VCRzNHUWtaeGROdlRVLW4yZHhJSE9zZms5ZnQ3eEg4VHFMVlhVbw?oc=5",
-   "fecha": "Fri, 04 Dec 2026 17:58:22 GMT",
-   "titulo_es": "Cómo la inteligencia artificial puede abrir una nueva etapa de descubrimientos científicos",
-   "resumen_es": "Aldo Geuna analiza el potencial de la IA para impulsar nuevos descubrimientos científicos, según una conferencia de la UNSAM.",
-   "tema": "ia",
-   "score": 6.0,
-   "idioma": "es",
-   "agregado": "2026-12-05T07:56:22.648935+00:00"
-  },
-  {
    "id": "yt:AHbfdIQlE4M",
    "fuente": "youtube",
    "yt": "AHbfdIQlE4M",
@@ -13596,22 +13452,6 @@
    "agregado": "2026-12-05T07:56:22.648935+00:00"
   },
   {
-   "id": "nt:e203d6d7e8cf5f60",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Cámara de comercio y distrito lanzaron Rumbo Cartagena 2.0 para impulsar empresas e innovación",
-   "canal": "Caracol Radio",
-   "canal_id": "medio:Caracol Radio",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPd1A5X3BjeUZjdnpaTzlSVlo4a1JMb2tGeGJ3NmhRaXhnR1UwWHVLa29OeGh0bzhlYzYzNk8zQWFkYnI4MDJoalEtb3FyYkM5TkVjY1FvdER0QjlILW5ZUmZla05wRndKakZaSHRVRk5PSnhlNU1SY3JaYnFuOEo3SnRHcTMydzFJQkVpajJOb2NjQVEzWW9ZMmp1d2JIbGhqMWZKWm10TFhmY0l2eHJFdElXMXQteV9uaEZLSDFOeEg3d0N3X21B0gHbAUFVX3lxTE9iXzZFTnIwVmk4aEFqYTFZTzdhTUFRR0FqTjZxZmU3R05HTndKTUNJZ1gzSll1Z2hiblNNd0JWTGhxZHV2aHlaWEx1cGhnUmtySnRaTnpzcWVyWW14cnFxS0huR1BRQXFxTkZVdWVveGtrUEV2dzltdExDTjJYSHhBQnkwVEI4VWtxRDdBWVF2THFBTVFncHdtOFlzaTAtOXR5VDlxWVE0VnI1LUxySGNzSXlwVGFzeFhlYWNlbTFqd2hlbGtORmRwaW9UN0toelpKcXk0M1ltR3pIQQ?oc=5",
-   "fecha": "Tue, 01 Dec 2026 21:00:04 GMT",
-   "titulo_es": "Rumbo Cartagena 2.0 busca impulsar empresas e innovación",
-   "resumen_es": "La Cámara de Comercio y el distrito lanzaron una iniciativa para promover el desarrollo empresarial y la innovación en Cartagena.",
-   "tema": "negocios",
-   "score": 6.0,
-   "idioma": "es",
-   "agregado": "2026-12-05T07:56:22.648935+00:00"
-  },
-  {
    "id": "yt:KFDY35_WP8g",
    "fuente": "youtube",
    "yt": "KFDY35_WP8g",
@@ -13647,22 +13487,6 @@
    "tema": "negocios",
    "score": 6.0,
    "idioma": "en",
-   "agregado": "2026-12-05T07:56:22.648935+00:00"
-  },
-  {
-   "id": "nt:11d0cd91908ebcbe",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Networking para descubrir las últimas aplicaciones de la Inteligencia Artificial en empresas y negocios",
-   "canal": "Ayuntamiento de Colmenar Viejo",
-   "canal_id": "medio:Ayuntamiento de Colmenar Viejo",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUEFQc2doSHYtYndLSmg5M21xUDBRZ0kwZmQyNHplZ2h2V1pKUEtTZTRXV2hQdTdqTXlLWVZscEV4MlMzcmllaUo3ZDkwU0NVWmV0RHlnWFVBdU1GaUlUWTJva2RvZktBVUNKRkY2YXFSeFpqMEVJM3ZGdmNPRERieXB0M2ZUbkpUeXhjN1pzWGhic2s1VWxpdkJHYzJ4Qml6NnpHZVlSOExpNXVTUVluWDJoZTctVXczSm9kYnJ0bmpxUW9PaDByN0Y2V3BwZXNJNG9JVE9lblQ5QmxpOW01djVIcjN1QQ?oc=5",
-   "fecha": "Tue, 01 Dec 2026 10:57:48 GMT",
-   "titulo_es": "Encuentro sobre aplicaciones de inteligencia artificial en empresas",
-   "resumen_es": "Un evento de networking para conocer usos recientes de la inteligencia artificial en empresas y negocios.",
-   "tema": "ia",
-   "score": 6.0,
-   "idioma": "es",
    "agregado": "2026-12-05T07:56:22.648935+00:00"
   },
   {
@@ -13758,22 +13582,6 @@
    "tema": "historia",
    "score": 6.0,
    "idioma": "en",
-   "agregado": "2026-12-05T07:56:22.648935+00:00"
-  },
-  {
-   "id": "nt:efce025477838184",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Herramientas de IA para crear webs y programar en 2026",
-   "canal": "Hostinger",
-   "canal_id": "medio:Hostinger",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2JFLWJ0LWVNRFFVbm1icG5YUnU5cUM4azF3SkJUZWMyc2VRWjRVeEJaVjJUMkkyQzBHdmdsRzVHbHhMS1BFLXRUa2J3ckJkVDJrSHF4VDF6Z3A5YVlqMkVWTnhZSFBQYXdPQUhhX2dYbFNiWXZDdHZWOXlTTUhnSGVkaEs?oc=5",
-   "fecha": "Fri, 04 Dec 2026 14:15:32 GMT",
-   "titulo_es": "Herramientas de IA para crear sitios web y programar en 2026",
-   "resumen_es": "La nota reúne herramientas de inteligencia artificial orientadas a crear sitios web y programar. Puede ayudar a conocer opciones útiles para esos proyectos.",
-   "tema": "ia",
-   "score": 6.0,
-   "idioma": "es",
    "agregado": "2026-12-05T07:56:22.648935+00:00"
   },
   {
@@ -14100,22 +13908,6 @@
    "agregado": "2026-12-04T23:17:57.668860+00:00"
   },
   {
-   "id": "nt:5aa11b0c9c9e3e91",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
-   "canal": "Science Daily",
-   "canal_id": "medio:Science Daily",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1qSlU5NUQteFFuYm1vZkZDRlcwNjdtTTRab2k5d3FzU0sydzFiNGRPZHVQQ3ZKTDhrUUttbWdzTmJDWDFrMTVJekx1S3NrUDFRdk5Bb2J4TndNVHh6ZGJ1QlJTN0ZwcmhENnRRbmw0Yw?oc=5",
-   "fecha": "Thu, 03 Dec 2026 03:25:26 GMT",
-   "titulo_es": "Científicos de Oxford descubren un material que desafía una regla fundamental de la energía solar",
-   "resumen_es": "La nota presenta un material estudiado por científicos de Oxford que podría cuestionar límites conocidos de la conversión solar. Explica un avance científico relacionado con la energía fotovoltaica.",
-   "tema": "ciencia",
-   "score": 7.0,
-   "idioma": "en",
-   "agregado": "2026-12-04T23:17:57.668860+00:00"
-  },
-  {
    "id": "yt:DML24R1x3W0",
    "fuente": "youtube",
    "yt": "DML24R1x3W0",
@@ -14208,22 +14000,6 @@
    "tema": "ia",
    "score": 7.0,
    "idioma": "en",
-   "agregado": "2026-12-04T23:17:57.668860+00:00"
-  },
-  {
-   "id": "nt:b5398021d451be76",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Nínive, el descubrimiento de la mítica capital de los asirios",
-   "canal": "Historia National Geographic",
-   "canal_id": "medio:Historia National Geographic",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMnJnYk1GNE9aZF9ZTWgzTDhQZk1uM3dUU2hEV3g2TWVQdlZHVTFMX05KNXZkWktFWUlXcFNpZFJrZWtQX2NWb3JMdVBvaEZoSV85c1owVjhXVS1tRVdldGxpNzBlX0lGdUFMYnpEc3JIWFJLZGplcnZJUWRleGhVMFUyTHh0cTd3cjBnaGQ0S1BSQVNoeTBhVUJTSzNyZw?oc=5",
-   "fecha": "Mon, 30 Nov 2026 16:15:35 GMT",
-   "titulo_es": "Nínive, el descubrimiento de la mítica capital asiria",
-   "resumen_es": "Una nota sobre el hallazgo y la exploración arqueológica de Nínive, antigua capital del Imperio asirio.",
-   "tema": "historia",
-   "score": 7.0,
-   "idioma": "es",
    "agregado": "2026-12-04T23:17:57.668860+00:00"
   },
   {
@@ -14452,22 +14228,6 @@
    "tema": "ia",
    "score": 6.0,
    "idioma": "es",
-   "agregado": "2026-12-04T23:17:57.668860+00:00"
-  },
-  {
-   "id": "nt:75ad2c71d12361d1",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Reducing the environmental footprint of medical imaging",
-   "canal": "Michigan Medicine",
-   "canal_id": "medio:Michigan Medicine",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOTRjVHRsOUpyZnIydFlodDNiRElmclo4MEVSZ0d1WDhMVE1aaUtpYnFWYmhXcjYxQkJKSi1VZEYyc1JrTUowQVk0MTNxZ3duYVZkemMyQkM0OEwyVHlfQlBybmtDQjd0aFFmZjRON1Bkek5VendzelJINXRRLVdNdDVxQjFaWDJ6Um9LUXptRUYxZm5jdkhv?oc=5",
-   "fecha": "Wed, 02 Dec 2026 12:00:00 GMT",
-   "titulo_es": "Cómo reducir el impacto ambiental de las imágenes médicas",
-   "resumen_es": "La nota aborda formas de disminuir la huella ambiental de los estudios de diagnóstico por imágenes. Puede aportar una mirada sobre sostenibilidad en la práctica médica.",
-   "tema": "ciencia",
-   "score": 6.0,
-   "idioma": "en",
    "agregado": "2026-12-04T23:17:57.668860+00:00"
   },
   {
