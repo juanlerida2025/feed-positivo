@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T19:36:48.701614+00:00",
+ "generado": "2026-12-16T09:13:29.413340+00:00",
  "feedback_recibido": [],
  "guardados": [],
  "reglas": [],
@@ -11485,22 +11485,6 @@
    "agregado": "2026-12-06T01:44:45.705742+00:00"
   },
   {
-   "id": "nt:9312506dacd1fe4f",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Los 5 agentes de IA más rápidos y sencillos para automatizar tareas [2026]",
-   "canal": "Blogthinkbig.com",
-   "canal_id": "medio:Blogthinkbig.com",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORGlfT3JQUUpZS0RDbTlVbXBMcUJYOWhhLWZ0SEt1NEpONS1XQXhhUGU4UWJnOHdvSl9wakpZLUJUYW5JMmZZNlV0NXZjRHY5QUhrNzdVdmdYN19XdmlaMDZVX1RBaURQTFFMRVRidzFyOFd0dXJPUzRUbGNwT3RGSA?oc=5",
-   "fecha": "Thu, 03 Dec 2026 17:02:56 GMT",
-   "titulo_es": "Cinco agentes de IA sencillos para automatizar tareas",
-   "resumen_es": "Una selección de agentes de inteligencia artificial para automatizar tareas, con foco en opciones rápidas y accesibles.",
-   "tema": "ia",
-   "score": 7.0,
-   "idioma": "es",
-   "agregado": "2026-12-06T01:44:45.705742+00:00"
-  },
-  {
    "id": "yt:HhljPiDPZ74",
    "fuente": "youtube",
    "yt": "HhljPiDPZ74",
@@ -11517,22 +11501,6 @@
    "tema": "ciencia",
    "score": 7.0,
    "idioma": "es",
-   "agregado": "2026-12-06T01:44:45.705742+00:00"
-  },
-  {
-   "id": "nt:73921df76d60cd1f",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-   "canal": "NVIDIA Blog",
-   "canal_id": "medio:NVIDIA Blog",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MV2l5ZXpJaTNDS1pUM29rdXM2S053RmM4MkdQXzl5djFmX00wRGJRZmNqcmF2NXZmc0tiZWRNV0gwY3BjVnJFR2ZvMEh0RF8taDk1SzhUa3M0YmphekFpdkp5ajZBVkRaRzk5SDhtWVpkSWlSVkNRSElsVzV0ZkE?oc=5",
-   "fecha": "Thu, 03 Dec 2026 17:47:55 GMT",
-   "titulo_es": "Superinteligencia, simulación y avances en corrección de errores cuánticos",
-   "resumen_es": "Sam Stanwyck, de NVIDIA, analiza cómo la simulación y la corrección de errores podrían acelerar el desarrollo de la computación cuántica. También explora posibles vínculos entre superinteligencia y simulación.",
-   "tema": "ia",
-   "score": 7.0,
-   "idioma": "en",
    "agregado": "2026-12-06T01:44:45.705742+00:00"
   },
   {
@@ -11643,22 +11611,6 @@
    "titulo_es": "Cómo aprende el cerebro: neuroeducación y neurociencia",
    "resumen_es": "Una charla extensa del neurocientífico David Bueno sobre el aprendizaje y el funcionamiento del cerebro. Presenta conceptos de neurociencia aplicados a la educación.",
    "tema": "ciencia",
-   "score": 7.0,
-   "idioma": "es",
-   "agregado": "2026-12-06T01:44:45.705742+00:00"
-  },
-  {
-   "id": "nt:4a1064ef59037f1a",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Cómo los agentes de IA están cambiando las reglas del comercio electrónico",
-   "canal": "Infobae",
-   "canal_id": "medio:Infobae",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUDVsclBNa3JQVnJBelJ0ODFQWng0S0ZZY05rQnNCVW5tMlBaOGNSNjU5YnVOWWhNZDhZNFRWdGhORTV5Wk9Mb2VSSF82SlYtdXBNbUJWaFFBN1JSMTMtY2dsT2RuajBicEZtaHk1TUxZTWc2TnZvalMzenkwRmZFNWRxRldUTV9qWmQtZ2dOZ1k5b1BsTFV5OWFqT3lVWW10dXREMEtUbnB3bHFGb19HZm9Mb2RVaXlqYmfSAdQBQVVfeXFMUEhFNW5sTjhhOHVERWtKTnVUanNWclNhV3FTVzRscG5hbmxZNUMxZU9jSDdFRUxFZXNQdlVZeGZBd2RXdU5Wb0hVb2lqOTh0YU1NN0prVVRvQndfQzZfT1IzUXFEQ1RqQmlSTGN4QTduZ1I2QlFSZkUwdFR3bUN1eTNlSVpZOFVTLVNYcTZ6bG5DdHRraFpOaEdNeUdISGNoZTVoU0JMMFM4d1k3Qmh6NTlVdUFEWDI4ajJLTW56S2tWSEdwWS1xWHFnNk53cW1wNnZnT0E?oc=5",
-   "fecha": "Thu, 03 Dec 2026 03:01:00 GMT",
-   "titulo_es": "Cómo los agentes de IA están cambiando el comercio electrónico",
-   "resumen_es": "La nota explora cómo los agentes de inteligencia artificial pueden modificar la experiencia de compra y las operaciones del comercio electrónico.",
-   "tema": "ia",
    "score": 7.0,
    "idioma": "es",
    "agregado": "2026-12-06T01:44:45.705742+00:00"
@@ -11816,22 +11768,6 @@
    "agregado": "2026-12-06T01:44:45.705742+00:00"
   },
   {
-   "id": "nt:84f0dfdccb8ca62d",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "How Asia Pacific innovation is reshaping global oncology ASCO Breakthrough Program Committee Chair on bridging the gap between laboratory discovery, clinical trial design, and patient care",
-   "canal": "The Cancer Letter",
-   "canal_id": "medio:The Cancer Letter",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxRFIzc2xrTWEzNnlWQzVzVXRyaFlFUDQ5OHEwcjNPQjhMTFZtQnZxY0dTT3JkMElvOEY4TWJsRHd5eTJUVndIQ3JwUlhfRGR1QmVoQ2RRaTBKY1VhZTI2ZDFyaG4?oc=5",
-   "fecha": "Fri, 04 Dec 2026 20:28:25 GMT",
-   "titulo_es": "Innovación oncológica en Asia-Pacífico",
-   "resumen_es": "Una conversación sobre cómo conectar los descubrimientos de laboratorio, el diseño de ensayos clínicos y la atención a pacientes en oncología.",
-   "tema": "ciencia",
-   "score": 7.0,
-   "idioma": "en",
-   "agregado": "2026-12-06T01:44:45.705742+00:00"
-  },
-  {
    "id": "yt:cXYG-utg5HM",
    "fuente": "youtube",
    "yt": "cXYG-utg5HM",
@@ -11965,38 +11901,6 @@
    "agregado": "2026-12-06T01:44:45.705742+00:00"
   },
   {
-   "id": "nt:653c20a3bb088839",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Ex-AWS leaders raise $2M for Blunom, a Seattle-area startup aiming to rein in corporate AI",
-   "canal": "GeekWire",
-   "canal_id": "medio:GeekWire",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb3VJX3JEQW9hSW93S0N4NUI1Nk5fdGhaNm5NZjdtTVgzVDF5em4xbGIzLVVnVVdkSHNWZHFnR1lvOGFTZjlZRGlaV1E4ejlwTXVhQTJBc05sSExCNEREcDY5a01yYlpRdkJlS29NZFl1ZlItRGlHVUs1UjJMa0tRMEpYREFvV3ZJYW1iLTFHUTJRdHVlS2NRV2FWYThBUGg1bURxT1ZBT3J2TWoyVjBqcWFwTFZSbEx2aUt3?oc=5",
-   "fecha": "Wed, 02 Dec 2026 21:54:14 GMT",
-   "titulo_es": "Blunom recauda fondos para ayudar a controlar el uso corporativo de la IA",
-   "resumen_es": "La startup fundada por exdirectivos de AWS busca desarrollar herramientas para gestionar y supervisar la inteligencia artificial en empresas.",
-   "tema": "ia",
-   "score": 6.0,
-   "idioma": "en",
-   "agregado": "2026-12-06T01:44:45.705742+00:00"
-  },
-  {
-   "id": "nt:f8c0b47359586e7f",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "One Year into Genesis Mission, Stony Brook Expands Its Role in AI-Powered Scientific Discovery",
-   "canal": "SBU News",
-   "canal_id": "medio:SBU News",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZTFDaldGWmNLMC1jeU5yV29lZUJlTnZaODZhcXRXaUpLTWNXRnFRZjA2cldaS2haNjhFZ3BMd3VXYnFINTlmMUdDM0x6Vk1vNEZmdXNjbkZqLUt1cDlYZU1wOFFsWnphbTI5ekQ4MXEtSUxoTzNRQlpSVUNlbDZBaHltRjJsTXR5VFl5Rl9tWENkdjNFSzI2LVRCdFdaTHhPQktpZkk2emVnWHdfQlJhOFhYM1Rod1EtNmRJelFBMERqVjlJS3I0T3RHUDQxUQ?oc=5",
-   "fecha": "Wed, 02 Dec 2026 19:05:32 GMT",
-   "titulo_es": "Stony Brook amplía su participación en el descubrimiento científico con IA",
-   "resumen_es": "La universidad describe cómo amplía su trabajo en investigación científica asistida por inteligencia artificial dentro de la iniciativa Genesis Mission.",
-   "tema": "ia",
-   "score": 6.0,
-   "idioma": "en",
-   "agregado": "2026-12-06T01:44:45.705742+00:00"
-  },
-  {
    "id": "yt:N2CZtVTvnKc",
    "fuente": "youtube",
    "yt": "N2CZtVTvnKc",
@@ -12032,22 +11936,6 @@
    "tema": "negocios",
    "score": 6.0,
    "idioma": "en",
-   "agregado": "2026-12-06T01:44:45.705742+00:00"
-  },
-  {
-   "id": "nt:35eabb915489697b",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Automatización de viajes con IA: Amadeus mira a 2032",
-   "canal": "El Enviador",
-   "canal_id": "medio:El Enviador",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lZEQ2Y2hNa3lKTzFnanloLVdMQllRR001a2ZGd0hVUzZ5WWxDM0V0WnBiSHFYLVk0WDhZNFhVbjFUY2JiNmthVFlSR3dBTVFvRTF5dWp5aldSMWtLX2NueTZIS2Q4c1oxelp0dGhMSWdSSmVY?oc=5",
-   "fecha": "Wed, 02 Dec 2026 15:35:20 GMT",
-   "titulo_es": "Amadeus proyecta la automatización de viajes con IA hacia 2032",
-   "resumen_es": "La nota aborda cómo Amadeus imagina la incorporación de inteligencia artificial en la planificación y gestión de viajes durante los próximos años.",
-   "tema": "ia",
-   "score": 6.0,
-   "idioma": "es",
    "agregado": "2026-12-06T01:44:45.705742+00:00"
   },
   {
@@ -12103,22 +11991,6 @@
    "titulo_es": "Diez maravillas de la ingeniería: capítulo 1",
    "resumen_es": "Un recorrido por obras destacadas de la ingeniería y las soluciones técnicas que las hacen posibles.",
    "tema": "entretenimiento",
-   "score": 6.0,
-   "idioma": "es",
-   "agregado": "2026-12-06T01:44:45.705742+00:00"
-  },
-  {
-   "id": "nt:cc43975fb863b8a2",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "El 57% de las empresas detectó errores de sus agentes de IA por falta de contexto de negocio",
-   "canal": "Economis",
-   "canal_id": "medio:Economis",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUNMN1ViUHVoTGc4WnBta21tMXpaRlBWS2xXdGFOcWtYM2FiYVcyNUJBdzRBRnFLd1pGTVptYUFyeER0bERWclhjX2lhb0gyeXAxanplWkFzcGZkNUFGQ0ZhREZtMXV4WGpNZGhJeFVCUXdZV3haMVE5RWhKVTF4TnBLcDdSM2xBZWJEekhFQ1k2VGFMRHRZakNvdm4tOGdBNmRDam9fWW1GMkRRc185OWR5SkVPc3c?oc=5",
-   "fecha": "Sat, 05 Dec 2026 22:50:33 GMT",
-   "titulo_es": "Empresas detectan errores en agentes de IA por falta de contexto de negocio",
-   "resumen_es": "La nota señala que muchas empresas encuentran fallos en agentes de IA cuando estos no cuentan con suficiente contexto sobre el negocio. El tema ayuda a entender un desafío concreto al implementar estas herramientas.",
-   "tema": "ia",
    "score": 6.0,
    "idioma": "es",
    "agregado": "2026-12-06T01:44:45.705742+00:00"
