@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T21:09:08.774384+00:00",
+ "generado": "2026-12-17T05:59:23.849986+00:00",
  "feedback_recibido": [],
  "guardados": [],
  "reglas": [],
@@ -9688,22 +9688,6 @@
    "agregado": "2026-12-06T22:48:22.079703+00:00"
   },
   {
-   "id": "nt:060b4809177e1576",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Sierra completes 3 months of work in 2 days with Codex",
-   "canal": "OpenAI",
-   "canal_id": "medio:OpenAI",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RblQycUhUWFB0ekRnOXpvMzdtdk1sM253SjhzZU5tYm53eXZOTEJZbzcwaGJfTk1WTF9QVDRVODh2RUtDQTBzSWdTRkJRdkhESDRfNHo1MldHQVY2Wi0ta2xVWjlLbWt1bFVpQllSZC0yRDVXVlY3aG5n?oc=5",
-   "fecha": "Fri, 04 Dec 2026 00:43:48 GMT",
-   "titulo_es": "Sierra completa en dos días un trabajo de tres meses con Codex",
-   "resumen_es": "Un caso de uso de Codex en el que Sierra automatizó tareas y aceleró un proyecto de software, reduciendo de meses a días el tiempo de trabajo.",
-   "tema": "ia",
-   "score": 8.0,
-   "idioma": "en",
-   "agregado": "2026-12-06T22:48:22.079703+00:00"
-  },
-  {
    "id": "yt:poM2n8fBcag",
    "fuente": "youtube",
    "yt": "poM2n8fBcag",
@@ -9913,22 +9897,6 @@
    "agregado": "2026-12-06T22:48:22.079703+00:00"
   },
   {
-   "id": "nt:db28db04aab04213",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "How NASA’s latest innovation could transform medicine on Earth",
-   "canal": "Qazinform",
-   "canal_id": "medio:Qazinform",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdno2NjJyOWRvQ3pZbllEUUNMVmRwcXNRSWllemQtdjJxLVNJX1JxTjZZbnExRFZwM3FGUWNlTWV4WTN6RGIyejh0NWhidkI5S2lkeG9FMmhJeUxiUjJVMFY3NDF1V1BfQVZId21WZFVUM3ZkWFJ3NnJvZ1FzSENBaFpNUlJwVXdHUy0zYjVGWGJDb0Y1VXNkeHVWTdIBmwFBVV95cUxOWFNPTGRYM3ZRMHEzbG5nZFlFa0ZyMWZfLTBDTk5FblRDQUxjbkZSMk9HZTgxc1R6WTVVMTU5SmVxRVBmakdiVlRDZGtEZWdnMXlNWklQQkhCTDB1QXRyTElzWHVyMFhrTFhWTmg3U1V2cUp2OEZNcW1XVWstd1puOEI0OEIyWUdXbmZXdDRQeTBlNTBuSXhpaE1POA?oc=5",
-   "fecha": "Thu, 03 Dec 2026 12:51:20 GMT",
-   "titulo_es": "Cómo una innovación de la NASA podría transformar la medicina",
-   "resumen_es": "La nota presenta una innovación de la NASA y sus posibles aplicaciones médicas en la Tierra. Puede mostrar cómo la investigación espacial impulsa avances en salud.",
-   "tema": "ciencia",
-   "score": 7.0,
-   "idioma": "en",
-   "agregado": "2026-12-06T22:48:22.079703+00:00"
-  },
-  {
    "id": "yt:HPw4eiqOZfU",
    "fuente": "youtube",
    "yt": "HPw4eiqOZfU",
@@ -9983,22 +9951,6 @@
    "tema": "ciencia",
    "score": 7.0,
    "idioma": "en",
-   "agregado": "2026-12-06T22:48:22.079703+00:00"
-  },
-  {
-   "id": "nt:8e0b8a2349a5db5b",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Los avances tecnológicos ayudan a las personas con discapacidad a tener mayor autonomía, comunicarse o eliminar barreras en su día a día. Innovación en sillas de ruedas, en herramientas para expresarse o la estimulación cognitiva que empresas, entida",
-   "canal": "Instagram",
-   "canal_id": "medio:Instagram",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBla3J2ZG4yUi1kck9zdUxPVEM1NjRxdTQ2UGhYd0J1UG5TdjhQSmtGUkVxQVRYNkhWaTR2Njd0WHliSHAwWUx4c0hTQ3hhQ2VkMjY4VWJR?oc=5",
-   "fecha": "Tue, 01 Dec 2026 20:33:22 GMT",
-   "titulo_es": "Tecnología que favorece la autonomía de las personas con discapacidad",
-   "resumen_es": "Presenta innovaciones que ayudan a comunicarse, moverse y superar barreras cotidianas, desde sillas de ruedas hasta herramientas de estimulación cognitiva.",
-   "tema": "ciencia",
-   "score": 7.0,
-   "idioma": "es",
    "agregado": "2026-12-06T22:48:22.079703+00:00"
   },
   {
@@ -10168,22 +10120,6 @@
    "titulo_es": "Ingenieros de software que resuelven problemas reales",
    "resumen_es": "Un equipo trabaja durante seis semanas con la guía de desarrolladores profesionales para construir soluciones a problemas del mundo real.",
    "tema": "ia",
-   "score": 6.0,
-   "idioma": "en",
-   "agregado": "2026-12-06T22:48:22.079703+00:00"
-  },
-  {
-   "id": "nt:4575d6b2760d8536",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Pharmaceutical industry - Drug Discovery, Research, Innovation",
-   "canal": "Britannica",
-   "canal_id": "medio:Britannica",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMldZTmZfWnZES19TSHlnb3lUS2wyMDhXNWUyamlxbzhFbE10U0lmYVhaVHhscFUzbE0zWW5FRm9ycEYzVHJqZnJmZThCRC1zekxnWExXTG5wVnQ0aFhUZDRuYmtVZDdnclQ3TG1SUV9qMHU5OC1RTDlHWUx3dlBiM1hRM2NiMGRVU0ZYRFFfWjVGVGlCMmc?oc=5",
-   "fecha": "Thu, 03 Dec 2026 08:00:00 GMT",
-   "titulo_es": "Industria farmacéutica: descubrimiento, investigación e innovación de medicamentos",
-   "resumen_es": "Un panorama de cómo se investigan y desarrollan medicamentos y del papel de la innovación en la industria farmacéutica.",
-   "tema": "ciencia",
    "score": 6.0,
    "idioma": "en",
    "agregado": "2026-12-06T22:48:22.079703+00:00"
