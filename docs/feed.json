@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T15:04:36.660603+00:00",
+ "generado": "2026-12-18T20:34:40.614377+00:00",
  "feedback_recibido": [],
  "guardados": [],
  "reglas": [],
@@ -7625,22 +7625,6 @@
    "agregado": "2026-12-08T15:34:46.874164+00:00"
   },
   {
-   "id": "nt:3757399f34ed39a1",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "“Algo extraordinario”: una por una, las siete alucinantes imágenes del cosmos captadas por el telescopio Roman",
-   "canal": "La Nación",
-   "canal_id": "medio:La Nación",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOckZpV1lFTHF1emdfTlg4ZFNtallnbzB6RTdiMWxwY0ZMSG8tbkRJREhjZUpLYmI0U0I2WlNtV0FuU2k2S05xRDFzWXQ4ajIycEozalRES2VERTFsb0kxNTFuRDB3MEQyaWJoWEtzRFZPdnNPTERfZzRocXBBSmU5MS1PX2FReUNVM1ViU295QTh5ZXhVa2gtdlp4T2t6WllSTUxjVDQtbnM2Zko5LVhsTE5mRC0yLXAxV1JKMjFURW1zaU9nb05kTUNnQkh3b1ZmdGhUSnBLRExuRWxlWVlrLTYtaDQ?oc=5",
-   "fecha": "Tue, 08 Dec 2026 14:02:34 GMT",
-   "titulo_es": "Siete imágenes del cosmos captadas por el telescopio Roman",
-   "resumen_es": "Un recorrido por siete imágenes del universo obtenidas por el telescopio Roman. Vas a descubrir qué objetos y fenómenos cósmicos muestran.",
-   "tema": "ciencia",
-   "score": 8.0,
-   "idioma": "es",
-   "agregado": "2026-12-08T15:34:46.874164+00:00"
-  },
-  {
    "id": "yt:lNF8UVE8yhY",
    "fuente": "youtube",
    "yt": "lNF8UVE8yhY",
@@ -7717,22 +7701,6 @@
    "agregado": "2026-12-08T15:34:46.874164+00:00"
   },
   {
-   "id": "nt:0ce789aeb2cdf32e",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Investigación de la UBA: un debate ayuda a las personas a decidir mejor, pero puede perjudicar las decisiones de la IA",
-   "canal": "El Cronista",
-   "canal_id": "medio:El Cronista",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPZmdMTDVsZ25ySVFybVlTTDFrWGltU3VtYi1Gcmtfc3FxdG9NNlNaX0wzWTZib1dDLUtNWFBMR1lHRC1RZGZDT3BjeTZVa0Y1djR1anA5RzEwQUxac3FTTVJUVk1lV0tWcHVQX3VvV2VNWEVwaXpkVWlLbjlZMjluY25kX1F1Rk9EY0c5UWhmT3hPZUVSYWhTUG54ZUV5NmxqN0tiekJibHhrRzlRa2tKZGtuUnBOa3lVd3BmZm9LQUU4ZGxEYkhkeVdVVW5HQ09OYWo0U1ItbVUtR3JWMWlJLVF4clo4QWY5NTlrVFhOazI2N2tabEtTMHRMZk3SAZcCQVVfeXFMUDVJWmxXdFdpQlRmT2ZiNzZkM0JpZXkzeFdtZG45cUh1Y2ZqX1JXM2g0YjZTeGVvMjlQYTJFYTRxT3YtT3RaVVk0WVZtdGU4d3FmT3JJaGJWT3h3VVg1TWxFWWVYNUtIUXNQSjRvNlh3Um5BZFhTbTBXZ05oZlhrWDI1OTBvc2czdkQzazNfMC0wbmlyem1kSHI5SXdRVkJMZW5peldNUndZZDdqR3IzNXMtdUxfbFgtWUZGUDFKeXhhNFhrWHppdTJ1ZmxyRGRIYURHejdabVlMMkhrX1RCbjBwbnFCYUVUSEZWNW1PRWxmbjNFMmNHX2xpQV90YllVRzhGSWl1Ym13SGh1TGRNaHFyM0dxbVdB?oc=5",
-   "fecha": "Wed, 02 Dec 2026 13:46:05 GMT",
-   "titulo_es": "Un debate ayuda a las personas a decidir mejor, pero puede perjudicar a la IA",
-   "resumen_es": "Una investigación de la UBA analiza cómo debatir influye en las decisiones humanas y en el desempeño de sistemas de inteligencia artificial.",
-   "tema": "ia",
-   "score": 7.0,
-   "idioma": "es",
-   "agregado": "2026-12-08T15:34:46.874164+00:00"
-  },
-  {
    "id": "yt:tL5i4qwmnHM",
    "fuente": "youtube",
    "yt": "tL5i4qwmnHM",
@@ -7768,22 +7736,6 @@
    "tema": "historia",
    "score": 7.0,
    "idioma": "en",
-   "agregado": "2026-12-08T15:34:46.874164+00:00"
-  },
-  {
-   "id": "nt:ae2803a1bf978964",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Inteligencia artificial en medicina: cinco avances que pueden cambiar la forma de cuidar la salud",
-   "canal": "Los Andes",
-   "canal_id": "medio:Los Andes",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM0prWkVwbDBGVkMyakNaRWctX0RFN2tBeWZvcXRWaUFtR0E0LTFpR0FOemtLMDl3ZXBuNHM1VkFkNVdoSVkyRklNc004amczbExwclRZRDltenE0MkQ1WHJsWW92d2JiLXJCNG5aYjVGb3dNal9PYmpUQllidXZDemJ5MjJsS0pRLWk4UzJIX29UWnRBdHVsUUhsQ1BnNEpocjJTQUNETTkwZEJfaUZvdkRSMGlUcXVYSzR2OVctOF8xM1gtbW1LVUszVUFsODFOZXc?oc=5",
-   "fecha": "Tue, 01 Dec 2026 17:35:00 GMT",
-   "titulo_es": "Inteligencia artificial en medicina: cinco avances para el cuidado de la salud",
-   "resumen_es": "Una nota sobre cinco aplicaciones de la inteligencia artificial que podrían cambiar la forma de cuidar la salud.",
-   "tema": "ia",
-   "score": 7.0,
-   "idioma": "es",
    "agregado": "2026-12-08T15:34:46.874164+00:00"
   },
   {
@@ -7972,22 +7924,6 @@
    "titulo_es": "Puente Baluarte: el puente atirantado más alto del mundo",
    "resumen_es": "Presenta el Puente Baluarte y sus características de ingeniería, incluida su imponente altura. Una visita visual a una obra destacada de infraestructura mexicana.",
    "tema": "entretenimiento",
-   "score": 7.0,
-   "idioma": "es",
-   "agregado": "2026-12-08T15:34:46.874164+00:00"
-  },
-  {
-   "id": "nt:28cd62d572e0553c",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "El Centro de Civilización Islámica cobra vida en Taskent",
-   "canal": "Euronews.com",
-   "canal_id": "medio:Euronews.com",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQ2RjNFlhOHJ6NUNYX1hmMUljNERualFraGpsbDNldHc4YUxHM2dnN3FDaThIMXBFTXBCTjZ3anZEQkFKZHR6aHVMaVNZRmdCR1pZenVHVFA2Z3dvbVptTXJ5QmU3RUlkek4zMGNPVVVYV09fTjA3Tmp4R0MtMnJKbjVGZGc4MGtYTENHTzZqWVRnUnc3TnJSeW0xYndSWEFoM2pUX2VIODFocnRiRUdCTG5xRkhOYzdsUWpv?oc=5",
-   "fecha": "Mon, 07 Dec 2026 09:50:49 GMT",
-   "titulo_es": "El Centro de Civilización Islámica cobra vida en Taskent",
-   "resumen_es": "Una visita al nuevo centro de Taskent dedicado a la civilización islámica. Conocé el espacio y su propuesta de divulgación cultural e histórica.",
-   "tema": "historia",
    "score": 7.0,
    "idioma": "es",
    "agregado": "2026-12-08T15:34:46.874164+00:00"
