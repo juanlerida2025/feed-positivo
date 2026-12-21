@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T05:48:15.939692+00:00",
+ "generado": "2026-12-21T17:57:30.396211+00:00",
  "feedback_recibido": [],
  "guardados": [],
  "reglas": [],
@@ -3678,22 +3678,6 @@
    "agregado": "2026-12-11T05:57:07.501216+00:00"
   },
   {
-   "id": "nt:4fbdd26062760534",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "12 cursos gratis para dominar Claude, ChatGPT y Gemini como nadie",
-   "canal": "Blogthinkbig.com",
-   "canal_id": "medio:Blogthinkbig.com",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vWlM1NTZ4Q3BFNDNWM2h1RVJCWWNORXhqVGZKNlpwT05lcVpvcVdFcTB2YzJwYUVELS13NzV0amZpaXZyYW9ER2V4dF9WbWlpRFc4ZzlkcWhwQUhxUG4xLWduaTQ3djdrZ1F0VENDZDBFT21pSHNjVHpqOWN4LTQ?oc=5",
-   "fecha": "Wed, 09 Dec 2026 16:49:44 GMT",
-   "titulo_es": "12 cursos gratis para aprender a usar Claude, ChatGPT y Gemini",
-   "resumen_es": "Una selección de cursos gratuitos para aprender a usar herramientas de inteligencia artificial. Puede servir como punto de partida para explorar sus funciones y aplicaciones.",
-   "tema": "ia",
-   "score": 8.0,
-   "idioma": "es",
-   "agregado": "2026-12-11T05:57:07.501216+00:00"
-  },
-  {
    "id": "yt:4euLwj8Ti38",
    "fuente": "youtube",
    "yt": "4euLwj8Ti38",
@@ -3729,22 +3713,6 @@
    "tema": "historia",
    "score": 8.0,
    "idioma": "en",
-   "agregado": "2026-12-11T05:57:07.501216+00:00"
-  },
-  {
-   "id": "nt:a03de2ced77b6b24",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Hallazgo arqueológico en Saqqara: descubren una inédita tumba faraónica de 4.300 años con dos capillas y relieves excepcionales",
-   "canal": "Perfil",
-   "canal_id": "medio:Perfil",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPX1ZyOVFxYjVCcUpUSTNKalh6N29kYmUyWTFkN09ZUldtRWYzdTZ0NWNla01FNkdsMFBndWdTb2F3NW5neXpoVVBfaUZwNGkzSXU4WEFqSHZwOTVLb0lxdTZWTDZRazloZEd5d3BNOXBhZ2JlVmUwMFVsY05qZUkxTzhKcHVvMHBaQzl5YzVEeERoLWo0eTEzaUFYcW9sNlpPclZNOFctNWg5SVAzZWx3S1JVMnVncjV0dDQ5MGx0dGZYTnNTR1pwaXk2YllvTUE0YTdCU0kyU1hTMHc5VXZXellNNmZkRUNHcGdUc2xVRHVONGdBWU9Cb2VYZFg3WHZI?oc=5",
-   "fecha": "Wed, 09 Dec 2026 15:03:00 GMT",
-   "titulo_es": "Descubren una tumba faraónica de 4.300 años en Saqqara",
-   "resumen_es": "La nota cuenta el hallazgo de una tumba antigua con dos capillas y relieves excepcionales. Una novedad arqueológica que aporta pistas sobre el antiguo Egipto.",
-   "tema": "historia",
-   "score": 8.0,
-   "idioma": "es",
    "agregado": "2026-12-11T05:57:07.501216+00:00"
   },
   {
@@ -4033,22 +4001,6 @@
    "agregado": "2026-12-11T05:57:07.501216+00:00"
   },
   {
-   "id": "nt:d7a24a144bb2ad54",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Recuperaron 7 cráneos en una necrópolis histórica: ya identificaron más de 50 individuos que vivían hace 5000 años en España",
-   "canal": "TN",
-   "canal_id": "medio:TN",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNT2RfeklabXppdHdRT19NbmNPcE5CV3BCUWQxM29taWtaZ2VZZG9ZTGc3ZlZlRDZWVVhJdnQ4SGtPdUUxWGZhVko1dnVIRVpPZDlONHlaSC1EaEIwM1RNNFNmX3NTaFJsc1oxd3BzeXNKc0dIOXVFZU1xZ0hOQjZDak41VGktRkhHMzRRb3VZczgtS3VmdFZDam9NNmw2b0ZIdjNQaXNjXzlSS0cwYTBzZDNGSVVYdTVDei1CTUctY3BGWGx3UEo5QUc3c0ZrNzdMZGVIRVJxT3M5SlRwR2U0dnd5cWJoZkt2NW05WHhHQXg2MHNn0gGIAkFVX3lxTE82dkFqT1VYMkVRdTJlVHd0NjdWZ09kUm5ydk1NUmIwbUZRWElTYUljWV9JQ1hYMFZfdWduNEtqeGdOTXBYT3FKa014Rjk1dkY3RlpBS3F6NUxDRGR4YkZCZ2hUdUMtYl8yZV9rRm04RktZSVdtOHpvcmNoLWZzZEVGOXRkSVVXV045Nmh4LWt2TlJOWl9wdTdqLUs5QmxyMzRFSlNSSUVTWjJlczA3YkhPN2xXVnVTLVQtbTRXVWNGYnFmS3NHYVBJUThIaEdzMDNoM0FFRHJIM2tYRU9kVnFzU0dJV2s1U28yRXVqYXM5TjM4UWhUZ0c4ZmxDNjkzUUl1ZzBncHlKaA?oc=5",
-   "fecha": "Thu, 10 Dec 2026 14:51:08 GMT",
-   "titulo_es": "Identifican a más de 50 personas de una necrópolis de hace 5.000 años en España",
-   "resumen_es": "Una investigación arqueológica identificó a más de 50 individuos asociados con una necrópolis prehistórica española. La nota cuenta el hallazgo de siete cráneos y su contexto histórico.",
-   "tema": "historia",
-   "score": 7.0,
-   "idioma": "es",
-   "agregado": "2026-12-11T05:57:07.501216+00:00"
-  },
-  {
    "id": "yt:wRcjQ90yBms",
    "fuente": "youtube",
    "yt": "wRcjQ90yBms",
@@ -4068,22 +4020,6 @@
    "agregado": "2026-12-11T05:57:07.501216+00:00"
   },
   {
-   "id": "nt:3b7e777201a1fdbb",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "La NASA revela las primeras imágenes del universo capturadas por el telescopio Roman: “Lo mejor está por venir”",
-   "canal": "El Sol de México",
-   "canal_id": "medio:El Sol de México",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOODdXWlNYLTFvR1YyVVNJSmNVNXI4NTkxbTJTUWUtTDdHb2RvYjE0SnJyNGJZam1oMUl4VE5Nc25YMnJ4SlRBb1E4ZU5fOXJmSUNBc29kaDc3SUhOTXdodzNSQ2pCMklGX19HWWR6ZV9JbUhuQUtsby1NQWJhdFFFZUNnaGFacnF1REotazFPU0lYb2tXLWN6ZlhUei1UUG9IV1pTZlBlY0hoWUt6U0ZTYWk0alR6RVBqeEdzeGdSVEgya3J0UGZUZGx2a01YREdzSkxLejlyZ1ByVUxoNDRUSjdaRFRiVE1SeUFXa2d2ZmtMU0dpUGdOdUZB?oc=5",
-   "fecha": "Tue, 08 Dec 2026 20:44:21 GMT",
-   "titulo_es": "La NASA presenta las primeras imágenes del universo captadas por el telescopio Roman",
-   "resumen_es": "La nota presenta las primeras imágenes obtenidas por el telescopio espacial Roman y adelanta qué se espera de sus observaciones.",
-   "tema": "ciencia",
-   "score": 7.0,
-   "idioma": "es",
-   "agregado": "2026-12-11T05:57:07.501216+00:00"
-  },
-  {
    "id": "wk:50579b0eef6cb6fc",
    "fuente": "wikipedia",
    "tipo": "historia",
@@ -4096,22 +4032,6 @@
    "titulo_es": "Apolo 17: la última misión tripulada que caminó sobre la Luna",
    "resumen_es": "Un resumen de la última misión del programa Apolo y de la llegada de sus astronautas a Taurus-Littrow en 1972.",
    "tema": "historia",
-   "score": 7.0,
-   "idioma": "es",
-   "agregado": "2026-12-11T05:57:07.501216+00:00"
-  },
-  {
-   "id": "nt:46820c9c097d8fd4",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Google Nano Banana 3: cómo funciona la nueva IA para editar imágenes con capas y fondos transparentes",
-   "canal": "ITSitio",
-   "canal_id": "medio:ITSitio",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbGJaYVUyWG9XaGVTaExjNk0xNWtSUUp4VmVxVUpjeEoxcGdDSndhOXBaVFVfSk9nSDhlYjZJbWZWTnNQbDFaOEVMLTl0azNVRUVoZFRJNGc3UHhxcmFtU0tsMF81THVyREJkWGczcTdicDk1bVNxMzY0cjRPR01DSEUwVVk3MGF1WElxS0VEcUxud3gtRVJYbjgxTjExS19TQ1hSZnRoVjYzb25yVDBmNmk5ci1xQXI0eTBYN3JRLTRjVXpmd1Q0enpaYzZxUy00Z21aemY1Xy1FQTNvRXRtcnZLVQ?oc=5",
-   "fecha": "Thu, 10 Dec 2026 18:48:06 GMT",
-   "titulo_es": "Google Nano Banana 3: edición de imágenes con capas y fondos transparentes",
-   "resumen_es": "La nota explica cómo funciona esta herramienta de IA para editar imágenes y trabajar con capas y fondos transparentes.",
-   "tema": "ia",
    "score": 7.0,
    "idioma": "es",
    "agregado": "2026-12-11T05:57:07.501216+00:00"
@@ -4437,22 +4357,6 @@
    "tema": "negocios",
    "score": 6.0,
    "idioma": "en",
-   "agregado": "2026-12-11T05:57:07.501216+00:00"
-  },
-  {
-   "id": "nt:cefaf32a3486c21b",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "'Smart cities': las soluciones innovadoras que hacen las ciudades más eficientes y sostenibles",
-   "canal": "Cadena SER",
-   "canal_id": "medio:Cadena SER",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdFVHOHRoMEFvbVpnU1dQX09YdFY0ckwwcEZ4aXc3Z2RJRXRtVTBSTXVIeVYwWVVGa3pveVpnLWxtUkJYWmFXVFg1ckhmUGlZU2dJa2tsVVFVN3NWU2NRd3N6U2ctbVJVdENaTFlDS1I3WkFSUWN1RmpaU1VOWTdOZTFzdHl3S1plTlA1UUR2TVlQekZVTVNMWlFJejZBN19CNG4tUTh4WjY3T3B4NDQ2OHpYZlRGZ2MxVWhCcFE5VkN5a1FJYzFubDZYUDFtTGwyTUJUOFJTZFNPeGJaVE9aUGUwS2g0RE05ejQ4bGVYMjlKZw?oc=5",
-   "fecha": "Thu, 10 Dec 2026 07:44:45 GMT",
-   "titulo_es": "Soluciones innovadoras para hacer más eficientes y sostenibles las ciudades",
-   "resumen_es": "La nota presenta propuestas de ciudades inteligentes para mejorar la eficiencia urbana y la sostenibilidad.",
-   "tema": "entretenimiento",
-   "score": 6.0,
-   "idioma": "es",
    "agregado": "2026-12-11T05:57:07.501216+00:00"
   },
   {
