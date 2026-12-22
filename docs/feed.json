@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T17:57:30.396211+00:00",
+ "generado": "2026-12-22T02:11:27.735760+00:00",
  "feedback_recibido": [],
  "guardados": [],
  "reglas": [],
@@ -3573,38 +3573,6 @@
    "agregado": "2026-12-12T01:35:33.648143+00:00"
   },
   {
-   "id": "nt:032ef08acea4a78a",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "MIT to Site Google Quantum Computer at New Quantum Lab",
-   "canal": "Mirage News",
-   "canal_id": "medio:Mirage News",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOERNWUlXcGdPUndLMGdUcWd2RzRTNXdYSndtMzRVY0pEeFNKT0hnS21GMzFzN2ZvUi05b0NDcWZacU5qbzNvY1hxWVEzS0xfbUItZU9YYmY2dUVnY012LUpsX3MwNWVtajlBMFNWR3IzWGlldEtIdTcyNm1hSkh0VlJRZGk?oc=5",
-   "fecha": "Wed, 09 Dec 2026 11:34:00 GMT",
-   "titulo_es": "El MIT instalará una computadora cuántica de Google en un nuevo laboratorio",
-   "resumen_es": "La nota informa sobre la instalación de una computadora cuántica de Google en un nuevo laboratorio del MIT. Puede dar contexto sobre la investigación y la infraestructura cuánticas.",
-   "tema": "ciencia",
-   "score": 6.0,
-   "idioma": "en",
-   "agregado": "2026-12-12T01:35:33.648143+00:00"
-  },
-  {
-   "id": "nt:a5d0ff21c8dbc323",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "KACST Wins Energy Efficiency Award for Clean Hydrogen",
-   "canal": "Fuel Cells Works",
-   "canal_id": "medio:Fuel Cells Works",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbW9wdmc2TGpCOXUwMC15X1RHWDgxY2VBb3k2UU9MSlYxS3VfSk9pMXVMTG5qTGhyc3pRTHlXMDNDTDc4eFVwQnpnS1NlSW5aTVdrSzJ3N3ZfTmYzdlVET1UyeXR5TjFoVHcwck1ILThIS1FENUNOUkFxTXhtWkp1MU5Cakl1UnJZeU02RGNvX0JPcVZxdmdKMEtuQ1hDelVQSTNnOHRIaXVMeTN0a3RtZGpJMzZfNkVsTEp4ZXpreWthbTFB?oc=5",
-   "fecha": "Fri, 11 Dec 2026 13:23:00 GMT",
-   "titulo_es": "KACST recibe un premio por eficiencia energética en hidrógeno limpio",
-   "resumen_es": "La nota anuncia un reconocimiento relacionado con la eficiencia energética y el hidrógeno limpio. El título no aporta suficientes detalles para valorar más a fondo el desarrollo.",
-   "tema": "ciencia",
-   "score": 6.0,
-   "idioma": "en",
-   "agregado": "2026-12-12T01:35:33.648143+00:00"
-  },
-  {
    "id": "yt:PC9ctZxjCFU",
    "fuente": "youtube",
    "yt": "PC9ctZxjCFU",
@@ -3640,22 +3608,6 @@
    "tema": "negocios",
    "score": 6.0,
    "idioma": "en",
-   "agregado": "2026-12-12T01:35:33.648143+00:00"
-  },
-  {
-   "id": "nt:c7504ad86a0cbb80",
-   "fuente": "noticias",
-   "tipo": "nota",
-   "titulo": "Claude Lanza Herramientas Asíncronas para Mejorar la Eficiencia en Tareas",
-   "canal": "blockchain.news",
-   "canal_id": "medio:blockchain.news",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lX3BWUVpCbzREWXRUbl8zZFhFQ2h1M3htbVdoeWFGUk1uNTk5LU01djB2N1V1VTk0d1MxV041WkhvVTBtdGFGV19CUXIwNGlWbG42aWVuc0ljZDBuaDlvV3NGTDhDM29vaHBqTDJDSQ?oc=5",
-   "fecha": "Wed, 09 Dec 2026 22:08:50 GMT",
-   "titulo_es": "Claude incorpora herramientas asíncronas para agilizar tareas",
-   "resumen_es": "La nota presenta herramientas asíncronas de Claude y explica cómo pueden ayudar a mejorar la eficiencia al realizar tareas. El resumen disponible no permite conocer más detalles de la implementación.",
-   "tema": "ia",
-   "score": 6.0,
-   "idioma": "es",
    "agregado": "2026-12-12T01:35:33.648143+00:00"
   },
   {
